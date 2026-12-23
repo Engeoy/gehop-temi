@@ -1,0 +1,32 @@
+{
+ "b": "SDN",
+ "d": {
+  "de": "Nenne die 7 Länder mit einer Landgrenze zum Sudan",
+  "en": "Name the 7 countries that share a land border with Sudan",
+  "es": "Nombra los 7 países que tienen frontera terrestre con Sudán",
+  "fr": "Nomme les 7 pays qui ont une frontière terrestre avec le Soudan",
+  "it": "Nomina i 7 paesi che hanno un confine terrestre con il Sudan",
+  "pt": "Nomeie os 7 países que fazem fronteira terrestre com o Sudão"
+ },
+ "fonte": {
+  "de": "Die G7 und weitere Staaten rufen wegen einer Truppenkonzentration an der Grenze Sudan–Äthiopien zur Zurückhaltung auf.",
+  "en": "The G7 and partner countries have urged restraint over a military build-up on the Sudan–Ethiopia border.",
+  "es": "El G7 y otros países han pedido contención ante la concentración militar en la frontera entre Sudán y Etiopía.",
+  "fr": "Le G7 et d'autres pays ont appelé à la retenue face au renforcement militaire à la frontière Soudan–Éthiopie.",
+  "it": "Il G7 e altri paesi hanno chiesto moderazione per l'accumulo di forze al confine tra Sudan ed Etiopia.",
+  "pt": "O G7 e outros países pediram contenção diante da concentração militar na fronteira entre Sudão e Etiópia."
+ },
+ "g": 2,
+ "hecho": 1797458678535,
+ "k": "frontera",
+ "motivo": "Dichiarazione congiunta G7 e partner (15-16/12/2026: Sudan Tribune, Addis Standard, Arab News) sull'accumulo militare al confine Sudan–Etiopia. Impostazione solo geografica: i 7 confinanti del Sudan secondo FRONTERAS di datos.js (CAF EGY ERI ETH LBY SSD TCD), con il criterio frontera. Scartati: G20 (già usato il 14), Hormuz (12), Ucraina (15), terremoto nel Gansu (disastro). Gioco 2 perché i giochi 3 e 4 sono stati usati il 15 e il 16.",
+ "quien": "claude",
+ "t": {
+  "de": "Die Nachbarn des Sudan",
+  "en": "Sudan's neighbours",
+  "es": "Los vecinos de Sudán",
+  "fr": "Les voisins du Soudan",
+  "it": "I vicini del Sudan",
+  "pt": "Os vizinhos do Sudão"
+ }
+}

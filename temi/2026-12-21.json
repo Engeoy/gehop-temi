@@ -1,0 +1,41 @@
+{
+ "d": {
+  "de": "Setze die Flaggen der 9 offiziellen Beitrittskandidaten der Europäischen Union",
+  "en": "Place the flags of the 9 official candidate countries for the European Union",
+  "es": "Coloca las banderas de los 9 países candidatos oficiales a entrar en la Unión Europea",
+  "fr": "Place les drapeaux des 9 pays officiellement candidats à l'Union européenne",
+  "it": "Metti al loro posto le bandiere dei 9 paesi candidati ufficiali all'Unione Europea",
+  "pt": "Coloque as bandeiras dos 9 países candidatos oficiais à União Europeia"
+ },
+ "fonte": {
+  "de": "Am 16. Dezember hat Ungarn in Brüssel sein Veto gegen die letzten Beitrittskapitel der Ukraine und Moldaus aufgehoben.",
+  "en": "On 16 December in Brussels, Hungary lifted its veto on opening the last accession clusters for Ukraine and Moldova.",
+  "es": "El 16 de diciembre, en Bruselas, Hungría levantó su veto a la apertura de los últimos capítulos de adhesión de Ucrania y Moldavia.",
+  "fr": "Le 16 décembre à Bruxelles, la Hongrie a levé son veto à l'ouverture des derniers chapitres d'adhésion de l'Ukraine et de la Moldavie.",
+  "it": "Il 16 dicembre a Bruxelles l'Ungheria ha tolto il veto all'apertura degli ultimi capitoli di adesione di Ucraina e Moldavia.",
+  "pt": "Em 16 de dezembro, em Bruxelas, a Hungria retirou o veto à abertura dos últimos capítulos de adesão da Ucrânia e da Moldávia."
+ },
+ "g": 4,
+ "hecho": 1797748888653,
+ "ids": [
+  "ALB",
+  "BIH",
+  "GEO",
+  "MDA",
+  "MNE",
+  "MKD",
+  "SRB",
+  "TUR",
+  "UKR"
+ ],
+ "motivo": "Ungheria (governo Magyar) toglie il veto ai cluster finali di adesione di Ucraina e Moldavia (vertice UE 16/12; Daily News Hungary 17-18/12, Euronews 17/12 e notiziario 19/12); conferenza intergovernativa attesa lunedì 21 o martedì 22. Elenco = 9 candidati ufficiali secondo il pacchetto allargamento della Commissione (4/11/2026): ALB BIH GEO MDA MNE MKD SRB TUR UKR. Escluso il Kosovo perché è solo candidato potenziale; incluse Georgia (processo fermo ma status di candidato) e Turchia (negoziati fermi dal 2018). Scartati: tempesta Diane e naufragio a Lampedusa (disastri), attacchi in Ucraina (violenza). Gioco 4 perché il 18-19-20 sono usciti 4-3-2. Nota: l'UE c'era già il 18 (accordo con l'India), ma qui i paesi sono tutti diversi.",
+ "quien": "claude",
+ "t": {
+  "de": "Die EU-Beitrittskandidaten",
+  "en": "The EU candidate countries",
+  "es": "Los candidatos a entrar en la UE",
+  "fr": "Les pays candidats à l'UE",
+  "it": "I paesi candidati a entrare nell'UE",
+  "pt": "Os países candidatos à UE"
+ }
+}

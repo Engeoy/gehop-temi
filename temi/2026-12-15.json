@@ -1,0 +1,49 @@
+{
+ "d": {
+  "de": "Setze die Flaggen der Länder, die einen Krieg für einen Feiertag unterbrachen",
+  "en": "Place the flags of the countries that paused a war for a holiday",
+  "es": "Coloca las banderas de los países que detuvieron una guerra por una festividad",
+  "fr": "Place les drapeaux des pays qui ont suspendu une guerre pour une fête",
+  "it": "Metti al loro posto le bandiere dei paesi che hanno fermato una guerra per una festività",
+  "pt": "Coloque as bandeiras dos países que interromperam uma guerra por um feriado"
+ },
+ "fonte": {
+  "de": "Die USA und Russland haben Feiertagswaffenruhen in der Ukraine angekündigt (31.12.-2.1. und 6.-8.1.); Kiew unterstützt sie.",
+  "en": "The US and Russia have announced holiday truces in Ukraine (31 Dec-2 Jan and 6-8 Jan); Kyiv has backed them.",
+  "es": "Estados Unidos y Rusia han anunciado treguas en Ucrania por las fiestas (31 dic-2 ene y 6-8 ene); Kiev las ha apoyado.",
+  "fr": "Les États-Unis et la Russie ont annoncé des trêves en Ukraine pour les fêtes (31 déc.-2 janv. et 6-8 janv.) ; Kiev les soutient.",
+  "it": "Stati Uniti e Russia hanno annunciato tregue in Ucraina per le feste (31 dic-2 gen e 6-8 gen); Kiev le ha sostenute.",
+  "pt": "EUA e Rússia anunciaram tréguas na Ucrânia para as festas (31 dez-2 jan e 6-8 jan); Kiev as apoiou."
+ },
+ "g": 4,
+ "hecho": 1797248924021,
+ "ids": [
+  "GBR",
+  "FRA",
+  "BEL",
+  "DEU",
+  "AUT",
+  "HUN",
+  "RUS",
+  "USA",
+  "VNM",
+  "HRV",
+  "BIH",
+  "UKR",
+  "PHL",
+  "SLV",
+  "NIC",
+  "LKA",
+  "AFG"
+ ],
+ "motivo": "Cambiato su richiesta della redazione (14/12, 12:47): non più i confinanti dell'Ucraina ma i paesi che hanno fermato una guerra per una festività, collegato alle tregue di fine anno in Ucraina. Inclusi solo casi documentati in cui lo Stato ha osservato, dichiarato o ricambiato la tregua: tregua di Natale 1914 (GBR FRA BEL DEU, Austria-Ungheria = AUT HUN, RUS; Wikipedia); tregua del Tet 1968 (USA, VNM per entrambi i Vietnam; Wikipedia); tregue natalizie nelle guerre jugoslave (HRV BIH; PeaceRep); tregue di Pasqua 2025-2026 e Natale ortodosso in Russia-Ucraina (RUS UKR); tregue natalizie di governo con guerriglie: Filippine, El Salvador 1985, Nicaragua 1987, Sri Lanka 2001 (PeaceRep); tregua dell'Eid 2018 in Afghanistan. Esclusi per dubbio: Colombia, Mozambico, Yemen (tregua del 2022 solo coincidente col Ramadan), Serbia (nelle guerre jugoslave le parti erano forze serbe locali). Gioco 4 perché l'elenco non si può dedurre a memoria.",
+ "quien": "claude",
+ "t": {
+  "de": "Kriege, die an Feiertagen ruhten",
+  "en": "Wars paused for the holidays",
+  "es": "Guerras detenidas por las fiestas",
+  "fr": "Guerres suspendues pour les fêtes",
+  "it": "Guerre fermate per le feste",
+  "pt": "Guerras interrompidas pelas festas"
+ }
+}

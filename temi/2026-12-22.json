@@ -1,0 +1,34 @@
+{
+ "d": {
+  "de": "Nenne die 10 Länder, die der Wendekreis des Steinbocks durchquert",
+  "en": "Name the 10 countries crossed by the Tropic of Capricorn",
+  "es": "Nombra los 10 países que atraviesa el trópico de Capricornio",
+  "fr": "Nomme les 10 pays traversés par le tropique du Capricorne",
+  "it": "Nomina i 10 paesi attraversati dal Tropico del Capricorno",
+  "pt": "Nomeie os 10 países atravessados pelo Trópico de Capricórnio"
+ },
+ "g": 2,
+ "hecho": 1797835285830,
+ "ids": [
+  "CHL",
+  "ARG",
+  "PRY",
+  "BRA",
+  "NAM",
+  "BWA",
+  "ZAF",
+  "MOZ",
+  "MDG",
+  "AUS"
+ ],
+ "motivo": "Nessuna notizia nuova e dominante nelle ultime 24 ore adatta a un tema (Zaporizhzhia, Hezbollah a Beirut, incidente India–Pakistan, esecuzioni in Giordania scartati per tono o portata; la tregua di Natale Russia–Ucraina era già nel tema del 15). Tema originale legato alla data: il solstizio d'inverno (21 dic 2026, 20:50 UTC), quando il Sole è a picco sul Tropico del Capricorno. Paesi con territorio sulla linea a 23°26' S: Cile, Argentina, Paraguay, Brasile, Namibia, Botswana, Sudafrica, Mozambico, Madagascar, Australia (Tonga escluso: la linea passa solo in mare). Gioco 2 dopo il 4 del 21.",
+ "quien": "claude",
+ "t": {
+  "de": "Der Wendekreis des Steinbocks",
+  "en": "The Tropic of Capricorn",
+  "es": "El trópico de Capricornio",
+  "fr": "Le tropique du Capricorne",
+  "it": "Il Tropico del Capricorno",
+  "pt": "O Trópico de Capricórnio"
+ }
+}

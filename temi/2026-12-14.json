@@ -1,0 +1,51 @@
+{
+ "d": {
+  "de": "Nenne die 19 Mitgliedsländer der G20 (ohne EU und Afrikanische Union)",
+  "en": "Name the 19 member countries of the G20 (not counting the EU or the African Union)",
+  "es": "Nombra los 19 países miembros del G20 (sin contar la UE ni la Unión Africana)",
+  "fr": "Nomme les 19 pays membres du G20 (sans compter l'UE ni l'Union africaine)",
+  "it": "Nomina i 19 paesi membri del G20 (senza contare l'UE e l'Unione Africana)",
+  "pt": "Nomeie os 19 países membros do G20 (sem contar a UE nem a União Africana)"
+ },
+ "fonte": {
+  "de": "Heute und morgen findet in Doral (Miami, USA) der G20-Gipfel 2026 statt.",
+  "en": "The 2026 G20 leaders' summit is being held today and tomorrow in Doral (Miami, United States).",
+  "es": "Hoy y mañana se celebra en Doral (Miami, Estados Unidos) la cumbre de líderes del G20 de 2026.",
+  "fr": "Le sommet des dirigeants du G20 2026 se tient aujourd'hui et demain à Doral (Miami, États-Unis).",
+  "it": "Oggi e domani a Doral (Miami, Stati Uniti) si tiene il vertice dei leader del G20 2026.",
+  "pt": "A cúpula de líderes do G20 de 2026 acontece hoje e amanhã em Doral (Miami, Estados Unidos)."
+ },
+ "g": 2,
+ "hecho": 1797144056151,
+ "ids": [
+  "ARG",
+  "AUS",
+  "BRA",
+  "CAN",
+  "CHN",
+  "FRA",
+  "DEU",
+  "IND",
+  "IDN",
+  "ITA",
+  "JPN",
+  "KOR",
+  "MEX",
+  "RUS",
+  "SAU",
+  "ZAF",
+  "TUR",
+  "GBR",
+  "USA"
+ ],
+ "motivo": "Vertice G20 di Miami/Doral, 14-15 dicembre 2026 (Wikipedia, CBS, Chicago Council): già segnalato ieri come tema per lunedì. Elenco = 19 stati membri formali; il Sudafrica è incluso perché resta membro anche se Trump ha detto di non invitarlo a Miami (formula neutra: 'paesi membri', non 'partecipanti'). UE e UA esclusi perché non sono paesi. Gioco 2: nominare, tema di cultura generale. Nota: le date del vertice risultano 'pianificate'; se saltasse, cambiare la riga fonte.",
+ "quien": "claude",
+ "t": {
+  "de": "Die Länder der G20",
+  "en": "The G20 countries",
+  "es": "Los países del G20",
+  "fr": "Les pays du G20",
+  "it": "I paesi del G20",
+  "pt": "Os países do G20"
+ }
+}

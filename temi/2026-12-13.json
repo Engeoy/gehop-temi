@@ -1,0 +1,37 @@
+{
+ "d": {
+  "de": "Erkenne die Flaggen der 13 Inselstaaten der Karibik",
+  "en": "Recognise the flags of the 13 island countries of the Caribbean",
+  "es": "Reconoce las banderas de los 13 países insulares del Caribe",
+  "fr": "Reconnais les drapeaux des 13 États insulaires des Caraïbes",
+  "it": "Riconosci le bandiere dei 13 stati insulari dei Caraibi",
+  "pt": "Reconheça as bandeiras dos 13 países insulares do Caribe"
+ },
+ "g": 3,
+ "hecho": 1797057686694,
+ "ids": [
+  "ATG",
+  "BHS",
+  "BRB",
+  "CUB",
+  "DMA",
+  "DOM",
+  "GRD",
+  "HTI",
+  "JAM",
+  "KNA",
+  "LCA",
+  "VCT",
+  "TTO"
+ ],
+ "motivo": "Nessuna notizia adatta per domenica 13 (il G20 di Miami apre lunedì 14: meglio tenerlo per il tema di lunedì). Il 13 dicembre è la festa nazionale di Santa Lucia (giorno della santa patrona): tema originale sui 13 stati insulari dei Caraibi, tutti nella lista «isla» e nel continente America di datos.js. Bandiere varie e poco note, quindi gioco 3.",
+ "quien": "claude",
+ "t": {
+  "de": "Flaggen der Karibikinseln",
+  "en": "Flags of the Caribbean islands",
+  "es": "Banderas de las islas del Caribe",
+  "fr": "Drapeaux des îles des Caraïbes",
+  "it": "Bandiere delle isole dei Caraibi",
+  "pt": "Bandeiras das ilhas do Caribe"
+ }
+}

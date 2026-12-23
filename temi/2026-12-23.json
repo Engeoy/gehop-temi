@@ -1,0 +1,46 @@
+{
+ "d": {
+  "de": "Erkenne die Flaggen der 22 Länder mit einem Kreuz, auch im Wappen oder in einer Ecke",
+  "en": "Recognise the flags of the 22 countries that bear a cross, including in a coat of arms or a corner",
+  "es": "Reconoce las banderas de los 22 países que llevan una cruz, también en el escudo o en una esquina",
+  "fr": "Reconnais les drapeaux des 22 pays qui portent une croix, y compris dans les armoiries ou un coin",
+  "it": "Riconosci le bandiere dei 22 paesi che hanno una croce, anche nello stemma o in un angolo",
+  "pt": "Reconheça as bandeiras dos 22 países que têm uma cruz, inclusive no brasão ou num canto"
+ },
+ "g": 3,
+ "hecho": 1797921692054,
+ "ids": [
+  "DNK",
+  "SWE",
+  "NOR",
+  "FIN",
+  "ISL",
+  "CHE",
+  "GBR",
+  "GRC",
+  "GEO",
+  "TON",
+  "AUS",
+  "NZL",
+  "FJI",
+  "TUV",
+  "DMA",
+  "DOM",
+  "SVK",
+  "MLT",
+  "BDI",
+  "JAM",
+  "SRB",
+  "MDA"
+ ],
+ "motivo": "Nessuna notizia nuova e dominante nelle ultime 24 ore adatta a un tema (ponte di Kerch e Zaporizhzhia, raid su Sanaa, scontri a Beirut, alluvione in Ecuador, Ebola in Congo scartati per tono; Macron in Libano poco adatto: solo 2 confinanti). Tema originale sulle bandiere: i 22 paesi della lista SIMBOLOS.cruz di datos.js (croci nordiche, Union Jack, croci di Sant'Andrea di Giamaica e Burundi, croci negli stemmi di Slovacchia, Serbia, Moldavia, George Cross di Malta). Impostazione solo vessillologica, nessun riferimento religioso. Gioco 3 dopo il 4 del 21 e il 2 del 22; ultimo tema bandiere-simbolo mai usato nei 14 giorni.",
+ "quien": "claude",
+ "t": {
+  "de": "Flaggen mit einem Kreuz",
+  "en": "Flags with a cross",
+  "es": "Banderas con una cruz",
+  "fr": "Drapeaux avec une croix",
+  "it": "Bandiere con una croce",
+  "pt": "Bandeiras com uma cruz"
+ }
+}

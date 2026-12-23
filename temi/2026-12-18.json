@@ -1,0 +1,60 @@
+{
+ "d": {
+  "de": "Setze die Flaggen Indiens und der 27 Länder der Europäischen Union",
+  "en": "Place the flags of India and the 27 countries of the European Union",
+  "es": "Coloca las banderas de la India y de los 27 países de la Unión Europea",
+  "fr": "Place les drapeaux de l'Inde et des 27 pays de l'Union européenne",
+  "it": "Metti al loro posto le bandiere dell'India e dei 27 paesi dell'Unione Europea",
+  "pt": "Coloque as bandeiras da Índia e dos 27 países da União Europeia"
+ },
+ "fonte": {
+  "de": "Am 16. Dezember haben Indien und die Europäische Union in Brüssel ihr Freihandelsabkommen unterzeichnet.",
+  "en": "On 16 December in Brussels, India and the European Union signed their free trade agreement.",
+  "es": "El 16 de diciembre, en Bruselas, la India y la Unión Europea firmaron su acuerdo de libre comercio.",
+  "fr": "Le 16 décembre à Bruxelles, l'Inde et l'Union européenne ont signé leur accord de libre-échange.",
+  "it": "Il 16 dicembre a Bruxelles l'India e l'Unione Europea hanno firmato il loro accordo di libero scambio.",
+  "pt": "Em 16 de dezembro, em Bruxelas, a Índia e a União Europeia assinaram seu acordo de livre comércio."
+ },
+ "g": 4,
+ "hecho": 1797489700490,
+ "ids": [
+  "IND",
+  "DEU",
+  "AUT",
+  "BEL",
+  "BGR",
+  "CYP",
+  "HRV",
+  "CZE",
+  "DNK",
+  "EST",
+  "FIN",
+  "FRA",
+  "GRC",
+  "HUN",
+  "IRL",
+  "ITA",
+  "LVA",
+  "LTU",
+  "LUX",
+  "MLT",
+  "NLD",
+  "POL",
+  "PRT",
+  "ROU",
+  "SVK",
+  "SVN",
+  "ESP",
+  "SWE"
+ ],
+ "motivo": "Firma dell'accordo di libero scambio UE–India a Bruxelles il 16/12/2026 (Dainik Jagran 17/12, Outlook India, NewsBytes, Siasat): notizia economica forte e non violenta. Elenco = India + i 27 della lista «ue» di datos.js (28 paesi). Gioco 4 perché il 16 e il 17 sono usciti 3 e 2; bandiere europee simili tra loro (tricolori) rendono la sfida interessante. Scartati: BCE/BoE (non geografici), frana in Perù e mina di Asansol (disastri), Houthi su Yanbu (attacco).",
+ "quien": "claude",
+ "t": {
+  "de": "Das Handelsabkommen EU–Indien",
+  "en": "The EU–India trade deal",
+  "es": "El acuerdo comercial UE–India",
+  "fr": "L'accord commercial UE–Inde",
+  "it": "L'accordo commerciale UE–India",
+  "pt": "O acordo comercial UE–Índia"
+ }
+}

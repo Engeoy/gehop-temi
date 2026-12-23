@@ -1,0 +1,47 @@
+{
+ "d": {
+  "de": "Erkenne die Flaggen der 12 ECOWAS-Länder und der 3 Länder der Allianz der Sahelstaaten",
+  "en": "Recognise the flags of the 12 ECOWAS countries and the 3 of the Alliance of Sahel States",
+  "es": "Reconoce las banderas de los 12 países de la CEDEAO y los 3 de la Alianza de Estados del Sahel",
+  "fr": "Reconnais les drapeaux des 12 pays de la CEDEAO et des 3 de l'Alliance des États du Sahel",
+  "it": "Riconosci le bandiere dei 12 paesi della CEDEAO e dei 3 dell'Alleanza degli Stati del Sahel",
+  "pt": "Reconheça as bandeiras dos 12 países da CEDEAO e dos 3 da Aliança dos Estados do Sahel"
+ },
+ "fonte": {
+  "de": "Am Sonntag rief der 70. ECOWAS-Gipfel in Abuja zu einem Neustart der Beziehungen zu Mali, Burkina Faso und Niger auf.",
+  "en": "On Sunday in Abuja, the 70th ECOWAS summit called for a reset of relations with Mali, Burkina Faso and Niger.",
+  "es": "El domingo, en Abuja, la 70.ª cumbre de la CEDEAO pidió relanzar las relaciones con Malí, Burkina Faso y Níger.",
+  "fr": "Dimanche à Abuja, le 70e sommet de la CEDEAO a appelé à relancer les relations avec le Mali, le Burkina Faso et le Niger.",
+  "it": "Domenica ad Abuja il 70º vertice della CEDEAO ha chiesto di rilanciare i rapporti con Mali, Burkina Faso e Niger.",
+  "pt": "No domingo, em Abuja, a 70ª cúpula da CEDEAO pediu a retomada das relações com Mali, Burkina Faso e Níger."
+ },
+ "g": 3,
+ "hecho": 1797316878997,
+ "ids": [
+  "BEN",
+  "CPV",
+  "CIV",
+  "GMB",
+  "GHA",
+  "GIN",
+  "GNB",
+  "LBR",
+  "NGA",
+  "SEN",
+  "SLE",
+  "TGO",
+  "MLI",
+  "BFA",
+  "NER"
+ ],
+ "motivo": "70º vertice CEDEAO/ECOWAS ad Abuja (13/12/2026, allAfrica 14/12): rilancio dei rapporti con l'Alleanza degli Stati del Sahel. Le altre notizie forti (G20, tregue in Ucraina, Hormuz) sono già state usate dal 12 al 15; escluso il terremoto nel Gansu per non trasformare un disastro in gioco. Elenco: 12 membri attuali (Guinea-Bissau inclusa anche se sospesa dopo il golpe 2025: resta membro) + Mali, Burkina Faso, Niger usciti a gennaio 2025. Gioco 3 perché molte bandiere panafricane si somigliano (Mali/Senegal/Guinea, Ghana, Burkina) ed è una sfida di riconoscimento; diverso dai giochi 4-2-4 dei giorni precedenti.",
+ "quien": "claude",
+ "t": {
+  "de": "Westafrika: ECOWAS und Sahel",
+  "en": "West Africa: ECOWAS and the Sahel",
+  "es": "África occidental: CEDEAO y Sahel",
+  "fr": "Afrique de l'Ouest : CEDEAO et Sahel",
+  "it": "Africa occidentale: CEDEAO e Sahel",
+  "pt": "África Ocidental: CEDEAO e Sahel"
+ }
+}

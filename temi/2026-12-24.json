@@ -1,0 +1,34 @@
+{
+ "d": {
+  "de": "Nenne die 10 afrikanischen Länder, die schon vor 1960, dem Afrikajahr, unabhängig waren",
+  "en": "Name the 10 African countries already independent before 1960, the Year of Africa",
+  "es": "Nombra los 10 países africanos que ya eran independientes antes de 1960, el Año de África",
+  "fr": "Nomme les 10 pays africains déjà indépendants avant 1960, l'Année de l'Afrique",
+  "it": "Nomina i 10 paesi africani già indipendenti prima del 1960, l'Anno dell'Africa",
+  "pt": "Nomeie os 10 países africanos já independentes antes de 1960, o Ano da África"
+ },
+ "g": 2,
+ "hecho": 1798008400000,
+ "ids": [
+  "ETH",
+  "LBR",
+  "ZAF",
+  "EGY",
+  "LBY",
+  "MAR",
+  "SDN",
+  "TUN",
+  "GHA",
+  "GIN"
+ ],
+ "motivo": "Nessuna notizia nuova e dominante nelle ultime 24 ore adatta a un tema (Reuters 22/12: nuovo ambasciatore ucraino a Washington, Starship, chiusura di valichi Nigeria–Niger, esplosione in Serbia e drone in Iraq scartati per portata o tono). Tema da anniversario: il 24 dicembre 1951 la Libia divenne indipendente (75 anni domani), primo paese africano a farlo dopo la guerra. Elenco = paesi del continente África di datos.js con anno di indipendenza in FICHA anteriore al 1960: ETH (mai colonizzata), LBR 1847, ZAF 1910, EGY 1922, LBY 1951, MAR/SDN/TUN 1956, GHA 1957, GIN 1958. Gioco 2 dopo il 3 del 23. Il Sudan era già nel tema del 17, ma con criterio diverso.",
+ "quien": "claude",
+ "t": {
+  "de": "Afrika: unabhängig vor 1960",
+  "en": "Africa independent before 1960",
+  "es": "África independiente antes de 1960",
+  "fr": "L'Afrique indépendante avant 1960",
+  "it": "L'Africa indipendente prima del 1960",
+  "pt": "África independente antes de 1960"
+ }
+}

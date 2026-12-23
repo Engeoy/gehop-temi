@@ -1,0 +1,40 @@
+{
+ "d": {
+  "de": "Setze die Flaggen der Anrainerstaaten des Persischen Golfs auf ihr Land",
+  "en": "Place the flags of the countries on the Persian Gulf",
+  "es": "Coloca las banderas de los países que se asoman al golfo Pérsico",
+  "fr": "Place les drapeaux des pays qui bordent le golfe Persique",
+  "it": "Metti al loro posto le bandiere dei paesi che si affacciano sul Golfo Persico",
+  "pt": "Coloque as bandeiras dos países banhados pelo Golfo Pérsico"
+ },
+ "fonte": {
+  "de": "Die Spannungen zwischen den USA und dem Iran rund um die Straße von Hormus sind dieser Tage in den Nachrichten.",
+  "en": "Tensions between the United States and Iran around the Strait of Hormuz are in the news these days.",
+  "es": "Estos días las tensiones entre Estados Unidos e Irán en torno al estrecho de Ormuz están en el centro de la actualidad.",
+  "fr": "Les tensions entre les États-Unis et l’Iran autour du détroit d’Ormuz font l’actualité ces jours-ci.",
+  "it": "In questi giorni le tensioni tra Stati Uniti e Iran attorno allo Stretto di Hormuz sono al centro delle notizie.",
+  "pt": "As tensões entre os Estados Unidos e o Irã em torno do Estreito de Ormuz estão no noticiário destes dias."
+ },
+ "g": 4,
+ "hecho": 1796990000000,
+ "ids": [
+  "IRN",
+  "IRQ",
+  "KWT",
+  "SAU",
+  "BHR",
+  "QAT",
+  "ARE",
+  "OMN"
+ ],
+ "motivo": "Crisi di Hormuz e sanzioni USA all'Iran (Euronews, 8-9 dicembre 2026): tema geografico neutro, gli 8 paesi rivieraschi del Golfo Persico; bandiere simili tra loro (Emirati, Kuwait, Iraq), quindi gioco 4.",
+ "quien": "claude",
+ "t": {
+  "de": "Die Länder am Persischen Golf",
+  "en": "The Persian Gulf countries",
+  "es": "Los países del golfo Pérsico",
+  "fr": "Les pays du golfe Persique",
+  "it": "I paesi del Golfo Persico",
+  "pt": "Os países do Golfo Pérsico"
+ }
+}

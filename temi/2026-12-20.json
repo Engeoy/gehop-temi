@@ -1,0 +1,33 @@
+{
+ "d": {
+  "de": "Nenne die 9 Länder mit Portugiesisch als Amtssprache",
+  "en": "Name the 9 countries that have Portuguese as an official language",
+  "es": "Nombra los 9 países que tienen el portugués como lengua oficial",
+  "fr": "Nomme les 9 pays qui ont le portugais comme langue officielle",
+  "it": "Nomina i 9 paesi che hanno il portoghese come lingua ufficiale",
+  "pt": "Nomeie os 9 países que têm o português como língua oficial"
+ },
+ "g": 2,
+ "hecho": 1797662489138,
+ "ids": [
+  "PRT",
+  "BRA",
+  "AGO",
+  "MOZ",
+  "CPV",
+  "GNB",
+  "STP",
+  "TLS",
+  "GNQ"
+ ],
+ "motivo": "Nessuna notizia dominante nelle ultime 24 ore adatta a un tema (vertice Corea del Sud–USA a Mar-a-Lago solo bilaterale; Crimea, Yemen, naufragio e attentati scartati per tono). Tema originale da anniversario: il 20 dicembre 1999 Macao passò dal Portogallo alla Cina, fine dell'ultimo territorio portoghese d'oltremare. Elenco = lista «portugués» di IDIOMAS in datos.js (PRT BRA AGO MOZ CPV GNB STP TLS GNQ); elenco esplicito per includere anche il Portogallo. Gioco 2 perché il 19 è uscito il 3 e il 18 il 4. Il Portogallo era anche nel tema del 19 (segretari ONU), ma con criterio diverso.",
+ "quien": "claude",
+ "t": {
+  "de": "Die portugiesischsprachigen Länder",
+  "en": "The Portuguese-speaking countries",
+  "es": "Los países que hablan portugués",
+  "fr": "Les pays lusophones",
+  "it": "I paesi di lingua portoghese",
+  "pt": "Os países de língua portuguesa"
+ }
+}

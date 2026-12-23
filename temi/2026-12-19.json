@@ -1,0 +1,41 @@
+{
+ "d": {
+  "de": "Erkenne die Flaggen der 9 Herkunftsländer der UN-Generalsekretäre",
+  "en": "Recognise the flags of the 9 home countries of the UN secretaries-general",
+  "es": "Reconoce las banderas de los 9 países de origen de los secretarios generales de la ONU",
+  "fr": "Reconnais les drapeaux des 9 pays d'origine des secrétaires généraux de l'ONU",
+  "it": "Riconosci le bandiere dei 9 paesi d'origine dei segretari generali dell'ONU",
+  "pt": "Reconheça as bandeiras dos 9 países de origem dos secretários-gerais da ONU"
+ },
+ "fonte": {
+  "de": "Am 17. Dezember konnte sich der Sicherheitsrat zum 11. Mal nicht auf einen Nachfolger von António Guterres einigen.",
+  "en": "On 17 December the Security Council failed for the 11th time to choose António Guterres's successor.",
+  "es": "El 17 de diciembre el Consejo de Seguridad no logró, por 11.ª vez, elegir al sucesor de António Guterres.",
+  "fr": "Le 17 décembre, le Conseil de sécurité n'a pas réussi, pour la 11e fois, à choisir le successeur d'António Guterres.",
+  "it": "Il 17 dicembre il Consiglio di Sicurezza non è riuscito, per l'11ª volta, a scegliere il successore di António Guterres.",
+  "pt": "Em 17 de dezembro, o Conselho de Segurança não conseguiu, pela 11ª vez, escolher o sucessor de António Guterres."
+ },
+ "g": 3,
+ "hecho": 1797576073483,
+ "ids": [
+  "NOR",
+  "SWE",
+  "MMR",
+  "AUT",
+  "PER",
+  "EGY",
+  "GHA",
+  "KOR",
+  "PRT"
+ ],
+ "motivo": "Undicesimo straw poll senza esito al Consiglio di Sicurezza per il successore di Guterres (Al Jazeera 17/12/2026; mandato scade il 31/12). Tema storico neutro: i paesi d'origine dei 9 segretari generali (Lie NOR, Hammarskjöld SWE, U Thant MMR, Waldheim AUT, Pérez de Cuéllar PER, Boutros-Ghali EGY, Annan GHA, Ban KOR, Guterres PRT); nessun candidato attuale incluso per neutralità. Scartati: attacchi navali Iran, caschi blu uccisi, colonie in Cisgiordania (violenza/politica), UE–India (già usato il 18). Gioco 3 perché il 18 è uscito il 4 e il 17 il 2.",
+ "quien": "claude",
+ "t": {
+  "de": "Die Heimatländer der UN-Generalsekretäre",
+  "en": "Home countries of the UN secretaries-general",
+  "es": "Los países de los secretarios generales de la ONU",
+  "fr": "Les pays des secrétaires généraux de l'ONU",
+  "it": "I paesi dei segretari generali dell'ONU",
+  "pt": "Os países dos secretários-gerais da ONU"
+ }
+}
