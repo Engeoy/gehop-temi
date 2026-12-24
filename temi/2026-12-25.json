@@ -1,0 +1,85 @@
+{
+  "g": 4,
+  "ids": [
+    "RUS",
+    "UKR",
+    "BLR",
+    "MDA",
+    "EST",
+    "LVA",
+    "LTU",
+    "GEO",
+    "ARM",
+    "AZE",
+    "KAZ",
+    "UZB",
+    "TKM",
+    "KGZ",
+    "TJK"
+  ],
+  "t": {
+    "es": "Los 15 países nacidos de la URSS",
+    "it": "I 15 paesi nati dall'URSS",
+    "en": "The 15 countries born from the USSR",
+    "fr": "Les 15 pays nés de l'URSS",
+    "pt": "Os 15 países nascidos da URSS",
+    "de": "Die 15 Nachfolgestaaten der UdSSR"
+  },
+  "d": {
+    "es": "Las 15 repúblicas de la Unión Soviética, independientes desde 1991",
+    "it": "Le 15 repubbliche dell'Unione Sovietica, indipendenti dal 1991",
+    "en": "The 15 republics of the Soviet Union, independent since 1991",
+    "fr": "Les 15 républiques de l'Union soviétique, indépendantes depuis 1991",
+    "pt": "As 15 repúblicas da União Soviética, independentes desde 1991",
+    "de": "Die 15 Sowjetrepubliken, unabhängig seit 1991"
+  },
+  "info": {
+    "es": "El 25 de diciembre de 1991, hace 35 años, Mijaíl Gorbachov dimitió en un discurso televisado y en el Kremlin de Moscú se arrió la bandera roja soviética: terminaba la URSS. En su lugar quedaron 15 estados independientes. Encuentra sus banderas y colócalas en el país correcto.",
+    "it": "Il 25 dicembre 1991, 35 anni fa, Michail Gorbačëv si dimise con un discorso in TV e sul Cremlino di Mosca fu ammainata la bandiera rossa sovietica: finiva l'URSS. Al suo posto restarono 15 stati indipendenti. Trova le loro bandiere e mettile sul paese giusto.",
+    "en": "On 25 December 1991, 35 years ago, Mikhail Gorbachev resigned in a televised speech and the red Soviet flag was lowered over the Moscow Kremlin: the USSR was over. In its place stood 15 independent states. Find their flags and place them on the right country.",
+    "fr": "Le 25 décembre 1991, il y a 35 ans, Mikhaïl Gorbatchev démissionnait dans un discours télévisé et le drapeau rouge soviétique était descendu du Kremlin de Moscou : l'URSS prenait fin. À sa place, 15 États indépendants. Trouve leurs drapeaux et place-les sur le bon pays.",
+    "pt": "Em 25 de dezembro de 1991, há 35 anos, Mikhail Gorbachev renunciou em um discurso na TV e a bandeira vermelha soviética foi baixada no Kremlin de Moscou: era o fim da URSS. Em seu lugar ficaram 15 Estados independentes. Encontre as bandeiras e coloque-as no país certo.",
+    "de": "Am 25. Dezember 1991, vor 35 Jahren, trat Michail Gorbatschow in einer Fernsehansprache zurück, und über dem Moskauer Kreml wurde die rote Sowjetfahne eingeholt: Die UdSSR war am Ende. An ihre Stelle traten 15 unabhängige Staaten. Finde ihre Flaggen und setze sie auf das richtige Land."
+  },
+  "chicche": {
+    "es": [
+      "Lituania fue la primera república soviética en declarar la independencia, el 11 de marzo de 1990; Kazajistán, la última, el 16 de diciembre de 1991.",
+      "Esa misma noche, en el Kremlin, en lugar de la bandera soviética se izó la tricolor de Rusia.",
+      "Uzbekistán es uno de los dos únicos países doblemente sin litoral (el otro es Liechtenstein): todos sus vecinos tampoco tienen salida al mar.",
+      "La bandera de Turkmenistán lleva una franja roja con cinco motivos de alfombra (gul), que representan las cinco tribus principales del país."
+    ],
+    "it": [
+      "La Lituania fu la prima repubblica sovietica a dichiarare l'indipendenza, l'11 marzo 1990; il Kazakistan l'ultima, il 16 dicembre 1991.",
+      "Quella stessa sera, sul Cremlino, al posto della bandiera sovietica fu issato il tricolore della Russia.",
+      "L'Uzbekistan è uno dei due soli paesi doppiamente senza sbocco al mare (l'altro è il Liechtenstein): nemmeno i suoi vicini hanno accesso al mare.",
+      "La bandiera del Turkmenistan ha una striscia rossa con cinque motivi di tappeto (gul), che rappresentano le cinque tribù principali del paese."
+    ],
+    "en": [
+      "Lithuania was the first Soviet republic to declare independence, on 11 March 1990; Kazakhstan was the last, on 16 December 1991.",
+      "That same evening, the Russian tricolour was raised over the Kremlin in place of the Soviet flag.",
+      "Uzbekistan is one of only two doubly landlocked countries (the other is Liechtenstein): none of its neighbours has a coastline either.",
+      "Turkmenistan's flag has a red stripe with five carpet motifs (guls), representing the country's five main tribes."
+    ],
+    "fr": [
+      "La Lituanie fut la première république soviétique à proclamer son indépendance, le 11 mars 1990 ; le Kazakhstan la dernière, le 16 décembre 1991.",
+      "Le soir même, le drapeau tricolore de la Russie fut hissé sur le Kremlin à la place du drapeau soviétique.",
+      "L'Ouzbékistan est l'un des deux seuls pays doublement enclavés (l'autre est le Liechtenstein) : aucun de ses voisins n'a accès à la mer.",
+      "Le drapeau du Turkménistan porte une bande rouge avec cinq motifs de tapis (gul), qui représentent les cinq principales tribus du pays."
+    ],
+    "pt": [
+      "A Lituânia foi a primeira república soviética a declarar independência, em 11 de março de 1990; o Cazaquistão foi a última, em 16 de dezembro de 1991.",
+      "Naquela mesma noite, a bandeira tricolor da Rússia foi hasteada no Kremlin no lugar da bandeira soviética.",
+      "O Uzbequistão é um dos dois únicos países duplamente sem litoral (o outro é Liechtenstein): nenhum de seus vizinhos tem saída para o mar.",
+      "A bandeira do Turcomenistão tem uma faixa vermelha com cinco motivos de tapete (gul), que representam as cinco principais tribos do país."
+    ],
+    "de": [
+      "Litauen erklärte als erste Sowjetrepublik am 11. März 1990 seine Unabhängigkeit; Kasachstan als letzte am 16. Dezember 1991.",
+      "Noch am selben Abend wurde über dem Kreml anstelle der Sowjetfahne die russische Trikolore gehisst.",
+      "Usbekistan ist eines von nur zwei doppelten Binnenländern (das andere ist Liechtenstein): Auch keiner seiner Nachbarn hat einen Meerzugang.",
+      "Die Flagge Turkmenistans hat einen roten Streifen mit fünf Teppichmotiven (Göls), die für die fünf wichtigsten Stämme des Landes stehen."
+    ]
+  },
+  "quien": "claude",
+  "hecho": 1798094540527,
+  "motivo": "Notizie principali del 23-24/12: tregua natalizia di 48 ore Russia-Ucraina mediata dagli USA (già trattata il 15/12 con 'Guerre fermate per le feste') e tensioni USA-Iran nel Golfo (già il 12/12): per non ripetere, tema sull'anniversario di domani, 35 anni dalla fine dell'URSS (25/12/1991), sfondo storico della notizia del giorno. Formato g=4: ieri g=2, l'altro ieri g=3; venerdì, nessun cambio. 15 paesi (codici verificati in datos.js). Fonti: history.com 'The Soviet Union's final hours' (dimissioni TV, bandiera rossa ammainata e tricolore russo issato); Wikipedia 'Independence Day (Kazakhstan)' (16/12/1991, ultima repubblica); AOL/This Day in History (Lituania prima, 11/3/1990); WorldAtlas e Guinness sui paesi doppiamente senza sbocco (Uzbekistan, Liechtenstein); Wikipedia 'Flag of Turkmenistan' (cinque gul = cinque tribù). Notizie: Infobae/EFE 24/12, Anadolu morning briefing 23/12."
+}
