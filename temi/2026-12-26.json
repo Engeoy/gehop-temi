@@ -1,0 +1,78 @@
+{
+  "g": 3,
+  "k": "frontera",
+  "b": "CHN",
+  "t": {
+    "es": "Las banderas de los vecinos de China",
+    "it": "Le bandiere dei vicini della Cina",
+    "en": "Flags of China's neighbours",
+    "fr": "Les drapeaux des voisins de la Chine",
+    "pt": "As bandeiras dos vizinhos da China",
+    "de": "Die Flaggen der Nachbarn Chinas"
+  },
+  "d": {
+    "es": "Reconoce las banderas de los países con frontera terrestre con China",
+    "it": "Riconosci le bandiere dei paesi che confinano via terra con la Cina",
+    "en": "Recognise the flags of the countries that share a land border with China",
+    "fr": "Reconnais les drapeaux des pays ayant une frontière terrestre avec la Chine",
+    "pt": "Reconheça as bandeiras dos países que têm fronteira terrestre com a China",
+    "de": "Erkenne die Flaggen der Länder, die an Land an China grenzen"
+  },
+  "fonte": {
+    "es": "El 23 de diciembre Estados Unidos anunció que la tregua comercial con China se prorroga hasta el 10 de julio de 2027; Pekín lo confirmó el 24.",
+    "it": "Il 23 dicembre gli Stati Uniti hanno annunciato la proroga della tregua commerciale con la Cina fino al 10 luglio 2027; Pechino ha confermato il 24.",
+    "en": "On 23 December the United States announced that its trade truce with China is extended to 10 July 2027; Beijing confirmed it on the 24th.",
+    "fr": "Le 23 décembre, les États-Unis ont annoncé la prolongation de la trêve commerciale avec la Chine jusqu'au 10 juillet 2027 ; Pékin l'a confirmée le 24.",
+    "pt": "Em 23 de dezembro, os Estados Unidos anunciaram a prorrogação da trégua comercial com a China até 10 de julho de 2027; Pequim confirmou no dia 24.",
+    "de": "Am 23. Dezember gaben die USA bekannt, dass die Handelswaffenruhe mit China bis zum 10. Juli 2027 verlängert wird; Peking bestätigte dies am 24."
+  },
+  "info": {
+    "es": "El 23 de diciembre de 2026 Estados Unidos anunció una prórroga de seis meses de la tregua comercial con China, pactada en otoño de 2025; Pekín la confirmó al día siguiente. Miramos el mapa: China tiene frontera terrestre con 14 países, un récord mundial compartido, desde el Himalaya hasta las estepas de Asia Central. Reconoce sus banderas.",
+    "it": "Il 23 dicembre 2026 gli Stati Uniti hanno annunciato una proroga di sei mesi della tregua commerciale con la Cina, concordata nell'autunno 2025; Pechino l'ha confermata il giorno dopo. Guardiamo la mappa: la Cina confina via terra con 14 paesi, un record mondiale condiviso, dall'Himalaya alle steppe dell'Asia centrale. Riconosci le loro bandiere.",
+    "en": "On 23 December 2026 the United States announced a six-month extension of its trade truce with China, agreed in autumn 2025; Beijing confirmed it the next day. Let's look at the map: China has land borders with 14 countries, a shared world record, from the Himalayas to the steppes of Central Asia. Recognise their flags.",
+    "fr": "Le 23 décembre 2026, les États-Unis ont annoncé une prolongation de six mois de la trêve commerciale avec la Chine, conclue à l'automne 2025 ; Pékin l'a confirmée le lendemain. Regardons la carte : la Chine a une frontière terrestre avec 14 pays, un record mondial partagé, de l'Himalaya aux steppes d'Asie centrale. Reconnais leurs drapeaux.",
+    "pt": "Em 23 de dezembro de 2026, os Estados Unidos anunciaram a prorrogação por seis meses da trégua comercial com a China, firmada em outubro de 2025; Pequim confirmou no dia seguinte. Vamos ao mapa: a China faz fronteira terrestre com 14 países, um recorde mundial compartilhado, do Himalaia às estepes da Ásia Central. Reconheça as bandeiras deles.",
+    "de": "Am 23. Dezember 2026 gaben die USA bekannt, die im Herbst 2025 vereinbarte Handelswaffenruhe mit China um sechs Monate zu verlängern; Peking bestätigte dies am Tag darauf. Ein Blick auf die Karte: China grenzt an Land an 14 Länder, ein geteilter Weltrekord – vom Himalaya bis zu den Steppen Zentralasiens. Erkenne ihre Flaggen."
+  },
+  "chicche": {
+    "es": [
+      "China comparte el récord de países vecinos con uno de ellos: Rusia también tiene fronteras terrestres con 14 países.",
+      "Entre Afganistán y China está el mayor salto horario del mundo en una frontera terrestre: al cruzarla, el reloj cambia 3 horas y media.",
+      "La bandera de Nepal es la única bandera nacional que no es rectangular ni cuadrada: une dos banderines, y la Constitución explica paso a paso cómo dibujarla.",
+      "En la bandera de Kirguistán, el sol de 40 rayos encierra un tunduk, la abertura del techo de la yurta. En diciembre de 2023 sus rayos ondulados pasaron a ser rectos."
+    ],
+    "it": [
+      "La Cina condivide il record di paesi confinanti con uno dei suoi vicini: anche la Russia ha confini terrestri con 14 paesi.",
+      "Tra Afghanistan e Cina c'è il più grande salto di fuso orario al mondo su un confine terrestre: attraversandolo, l'orologio cambia di 3 ore e mezza.",
+      "La bandiera del Nepal è l'unica bandiera nazionale né rettangolare né quadrata: unisce due stendardi triangolari, e la Costituzione spiega passo per passo come disegnarla.",
+      "Nella bandiera del Kirghizistan il sole con 40 raggi racchiude un tunduk, l'apertura sul tetto della iurta. Nel dicembre 2023 i raggi, prima ondulati, sono diventati dritti."
+    ],
+    "en": [
+      "China shares the record for most neighbours with one of them: Russia also has land borders with 14 countries.",
+      "The border between Afghanistan and China has the biggest time jump of any land border in the world: cross it and the clock changes by 3 and a half hours.",
+      "Nepal's flag is the only national flag that is neither rectangular nor square: it joins two pennants, and the constitution explains step by step how to draw it.",
+      "On Kyrgyzstan's flag, the sun with 40 rays encloses a tunduk, the roof opening of a yurt. In December 2023 its wavy rays were made straight."
+    ],
+    "fr": [
+      "La Chine partage le record du nombre de pays voisins avec l'un d'eux : la Russie a elle aussi des frontières terrestres avec 14 pays.",
+      "Entre l'Afghanistan et la Chine se trouve le plus grand décalage horaire au monde sur une frontière terrestre : en la passant, l'heure change de 3 h 30.",
+      "Le drapeau du Népal est le seul drapeau national ni rectangulaire ni carré : il réunit deux fanions, et la Constitution explique étape par étape comment le tracer.",
+      "Sur le drapeau du Kirghizistan, le soleil à 40 rayons entoure un tunduk, l'ouverture du toit de la yourte. En décembre 2023, ses rayons ondulés sont devenus droits."
+    ],
+    "pt": [
+      "A China divide o recorde de países vizinhos com um deles: a Rússia também tem fronteiras terrestres com 14 países.",
+      "Entre o Afeganistão e a China está o maior salto de fuso horário do mundo em uma fronteira terrestre: ao cruzá-la, o relógio muda 3 horas e meia.",
+      "A bandeira do Nepal é a única bandeira nacional que não é retangular nem quadrada: une duas flâmulas, e a Constituição explica passo a passo como desenhá-la.",
+      "Na bandeira do Quirguistão, o sol de 40 raios envolve um tunduk, a abertura do teto da iurta. Em dezembro de 2023, seus raios ondulados ficaram retos."
+    ],
+    "de": [
+      "China teilt sich den Rekord für die meisten Nachbarländer mit einem von ihnen: Auch Russland hat Landgrenzen zu 14 Ländern.",
+      "Zwischen Afghanistan und China liegt der größte Zeitsprung der Welt an einer Landgrenze: Beim Übertritt ändert sich die Uhrzeit um dreieinhalb Stunden.",
+      "Nepals Flagge ist die einzige Nationalflagge, die weder rechteckig noch quadratisch ist: Sie vereint zwei Wimpel, und die Verfassung erklärt Schritt für Schritt, wie man sie zeichnet.",
+      "Auf Kirgisistans Flagge umschließt die Sonne mit 40 Strahlen einen Tündük, die Dachöffnung der Jurte. Im Dezember 2023 wurden die gewellten Strahlen begradigt."
+    ]
+  },
+  "quien": "claude",
+  "hecho": 1798181229271,
+  "motivo": "Notizia del 23-24/12: USA e Cina prorogano di sei mesi (fino al 10/7/2027) la tregua commerciale. L'altra notizia principale, la tregua di Natale in Ucraina, era già stata trattata il 15/12. Impostazione geografica: i 14 paesi confinanti con la Cina (criterio frontera+CHN, verificato in datos.js e con Guinness). Il criterio frontera era già uscito il 17/12 (Sudan), ma con altro formato e altra area. Formato g=3: ieri g=4, l'altro ieri g=2, quindi alternanza normale; sagoma lasciata per lunedì. Fonti: Al Jazeera 24/12/2026 (annuncio Bessent-Greer, scadenza, conferma del ministero del Commercio cinese, origine nell'ottobre 2025); Guinness World Records 'Most land boundaries' (Cina e Russia, 14); Wikipedia 'Afghanistan–China border' e howderfamily.com (salto di 3,5 ore); Wikipedia 'Flag of Nepal'; Wikipedia 'Flag of Kyrgyzstan' e The Diplomat gennaio 2024 (raggi e tunduk)."
+}
