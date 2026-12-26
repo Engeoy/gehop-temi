@@ -1,0 +1,88 @@
+{
+  "g": 2,
+  "ids": [
+    "DEU",
+    "AUT",
+    "SVK",
+    "HUN",
+    "HRV",
+    "SRB",
+    "ROU",
+    "BGR",
+    "MDA",
+    "UKR"
+  ],
+  "t": {
+    "es": "Los países del Danubio",
+    "it": "I paesi del Danubio",
+    "en": "The countries of the Danube",
+    "fr": "Les pays du Danube",
+    "pt": "Os países do Danúbio",
+    "de": "Die Länder an der Donau"
+  },
+  "d": {
+    "es": "Nombra los 10 países que el Danubio atraviesa o bordea, del nacimiento al mar Negro",
+    "it": "Nomina i 10 paesi che il Danubio attraversa o tocca, dalla sorgente al Mar Nero",
+    "en": "Name the 10 countries the Danube crosses or borders, from its source to the Black Sea",
+    "fr": "Nomme les 10 pays que le Danube traverse ou borde, de sa source à la mer Noire",
+    "pt": "Diga os 10 países que o Danúbio atravessa ou margeia, da nascente ao mar Negro",
+    "de": "Nenne die 10 Länder, durch die oder an denen die Donau bis zum Schwarzen Meer fließt"
+  },
+  "fonte": {
+    "es": "El domingo 27 de diciembre de 2026 Serbia celebra elecciones presidenciales; su capital, Belgrado, está a orillas del Danubio.",
+    "it": "Domenica 27 dicembre 2026 in Serbia si tengono le elezioni presidenziali; la capitale, Belgrado, è sul Danubio.",
+    "en": "On Sunday 27 December 2026 Serbia holds a presidential election; its capital, Belgrade, lies on the Danube.",
+    "fr": "Le dimanche 27 décembre 2026, la Serbie tient une élection présidentielle ; sa capitale, Belgrade, est au bord du Danube.",
+    "pt": "No domingo, 27 de dezembro de 2026, a Sérvia realiza eleições presidenciais; sua capital, Belgrado, fica às margens do Danúbio.",
+    "de": "Am Sonntag, dem 27. Dezember 2026, findet in Serbien die Präsidentschaftswahl statt; die Hauptstadt Belgrad liegt an der Donau."
+  },
+  "info": {
+    "es": "El 27 de diciembre de 2026 Serbia vota para elegir presidente. Su capital, Belgrado, está donde el río Sava se une al Danubio, el segundo río más largo de Europa tras el Volga: unos 2850 km hasta el mar Negro. Ningún otro río del mundo toca tantos países: son diez, y a veces el propio río hace de frontera. Serbia es uno de ellos: ¿cuáles son los demás?",
+    "it": "Il 27 dicembre 2026 la Serbia vota per eleggere il presidente. La capitale, Belgrado, sorge dove la Sava si unisce al Danubio, il secondo fiume più lungo d'Europa dopo il Volga: circa 2850 km fino al Mar Nero. Nessun altro fiume al mondo tocca così tanti paesi: sono dieci, e a volte è il fiume stesso a fare da confine. La Serbia è uno di loro: quali sono gli altri?",
+    "en": "On 27 December 2026 Serbia votes to elect its president. The capital, Belgrade, stands where the Sava joins the Danube, Europe's second-longest river after the Volga: about 2,850 km to the Black Sea. No other river in the world touches so many countries: there are ten, and in places the river itself is the border. Serbia is one of them: which are the others?",
+    "fr": "Le 27 décembre 2026, la Serbie vote pour élire son président. Sa capitale, Belgrade, se trouve là où la Save rejoint le Danube, deuxième plus long fleuve d'Europe après la Volga : environ 2 850 km jusqu'à la mer Noire. Aucun autre fleuve au monde ne touche autant de pays : ils sont dix, et parfois le fleuve sert de frontière. La Serbie en fait partie : quels sont les autres ?",
+    "pt": "Em 27 de dezembro de 2026, a Sérvia vota para eleger o presidente. A capital, Belgrado, fica onde o rio Sava encontra o Danúbio, o segundo rio mais longo da Europa, depois do Volga: cerca de 2.850 km até o mar Negro. Nenhum outro rio do mundo toca tantos países: são dez, e às vezes o próprio rio serve de fronteira. A Sérvia é um deles: quais são os outros?",
+    "de": "Am 27. Dezember 2026 wählt Serbien seinen Präsidenten. Die Hauptstadt Belgrad liegt dort, wo die Save in die Donau mündet. Die Donau ist nach der Wolga der zweitlängste Fluss Europas: rund 2850 km bis zum Schwarzen Meer. Kein anderer Fluss der Welt berührt so viele Länder: Es sind zehn, und mancherorts ist der Fluss selbst die Grenze. Serbien gehört dazu: Welche sind die anderen?"
+  },
+  "chicche": {
+    "es": [
+      "El Danubio pasa por cuatro capitales, más que ningún otro río del mundo: Viena, Bratislava, Budapest y Belgrado.",
+      "Moldavia tiene solo unos 480 metros de orilla del Danubio, pero le bastan para tener un puerto en el río: Giurgiulești.",
+      "El delta del Danubio, entre Rumanía y Ucrania, es según la UNESCO el mayor y mejor conservado de Europa: alberga más de 300 especies de aves.",
+      "El 31 de mayo de 2025 la Agencia Espacial Europea envió al espacio profundo, con una antena situada en España, el vals «El Danubio azul» de Johann Strauss hijo."
+    ],
+    "it": [
+      "Il Danubio attraversa quattro capitali, più di qualsiasi altro fiume al mondo: Vienna, Bratislava, Budapest e Belgrado.",
+      "La Moldavia ha solo circa 480 metri di riva sul Danubio, ma le bastano per avere un porto sul fiume: Giurgiulești.",
+      "Il delta del Danubio, tra Romania e Ucraina, è secondo l'UNESCO il più grande e meglio conservato d'Europa: ospita più di 300 specie di uccelli.",
+      "Il 31 maggio 2025 l'Agenzia spaziale europea ha inviato nello spazio profondo, con un'antenna in Spagna, il valzer «Sul bel Danubio blu» di Johann Strauss figlio."
+    ],
+    "en": [
+      "The Danube passes through four capitals, more than any other river in the world: Vienna, Bratislava, Budapest and Belgrade.",
+      "Moldova has only about 480 metres of Danube riverbank, but that is enough for a port on the river: Giurgiulești.",
+      "The Danube Delta, shared by Romania and Ukraine, is according to UNESCO the largest and best preserved in Europe: it is home to over 300 bird species.",
+      "On 31 May 2025 the European Space Agency used an antenna in Spain to beam Johann Strauss II's waltz “The Blue Danube” into deep space."
+    ],
+    "fr": [
+      "Le Danube traverse quatre capitales, plus que tout autre fleuve au monde : Vienne, Bratislava, Budapest et Belgrade.",
+      "La Moldavie n'a qu'environ 480 mètres de rive sur le Danube, mais cela lui suffit pour avoir un port sur le fleuve : Giurgiulești.",
+      "Le delta du Danube, entre Roumanie et Ukraine, est selon l'UNESCO le plus grand et le mieux préservé d'Europe : il abrite plus de 300 espèces d'oiseaux.",
+      "Le 31 mai 2025, l'Agence spatiale européenne a envoyé dans l'espace lointain, avec une antenne située en Espagne, la valse « Le Beau Danube bleu » de Johann Strauss fils."
+    ],
+    "pt": [
+      "O Danúbio passa por quatro capitais, mais do que qualquer outro rio do mundo: Viena, Bratislava, Budapeste e Belgrado.",
+      "A Moldávia tem só cerca de 480 metros de margem no Danúbio, mas isso basta para ter um porto no rio: Giurgiulești.",
+      "O delta do Danúbio, entre a Romênia e a Ucrânia, é segundo a UNESCO o maior e mais bem preservado da Europa: abriga mais de 300 espécies de aves.",
+      "Em 31 de maio de 2025, a Agência Espacial Europeia enviou ao espaço profundo, com uma antena na Espanha, a valsa “Danúbio Azul”, de Johann Strauss filho."
+    ],
+    "de": [
+      "Die Donau fließt durch vier Hauptstädte, mehr als jeder andere Fluss der Welt: Wien, Bratislava, Budapest und Belgrad.",
+      "Moldau hat nur rund 480 Meter Donauufer, doch das reicht für einen Hafen am Fluss: Giurgiulești.",
+      "Das Donaudelta zwischen Rumänien und der Ukraine ist laut UNESCO das größte und am besten erhaltene Europas: Über 300 Vogelarten leben dort.",
+      "Am 31. Mai 2025 schickte die Europäische Weltraumorganisation mit einer Antenne in Spanien den Walzer „An der schönen blauen Donau“ von Johann Strauss (Sohn) ins All."
+    ]
+  },
+  "quien": "claude",
+  "hecho": 1798267943533,
+  "motivo": "Notizia: domani, 27/12/2026, elezioni presidenziali in Serbia (Tanjug 25/12, New Union Post 22/12). Impostazione geografica neutra: i 10 paesi del Danubio, che passa da Belgrado; nessun riferimento a candidati. Preferito ai confinanti della Serbia per non ripetere il criterio frontera (17 e 26/12) e perché il tema del Kosovo è delicato. Scartati: tensioni USA-Cuba, raid in Yemen, fine della tregua natalizia in Ucraina (violenza in corso; tregua già trattata il 15/12). Formato g=2: ieri g=3, l'altro ieri g=4; sagoma lasciata per lunedì. Elenco esplicito, codici verificati in datos.js. Fonti: Wikipedia 'Danube' (10 paesi, 2850 km, secondo dopo il Volga) e IHK Ulm (stessi 10 paesi; indica 2872 km); WorldAtlas (4 capitali, primato); Wikipedia 'Giurgiulești' (circa 480 m, unico porto moldavo sul Danubio); UNESCO WHC 588 (delta, oltre 300 specie di uccelli); ESA 'ESA transmits the Blue Danube Waltz into deep space' (31/5/2025, antenna di Cebreros)."
+}
