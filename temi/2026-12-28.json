@@ -1,0 +1,86 @@
+{
+  "fmt": "ordina",
+  "g": 2,
+  "m": "pob",
+  "ids": [
+    "THA",
+    "LAO",
+    "CHN",
+    "KHM",
+    "VNM",
+    "MMR"
+  ],
+  "t": {
+    "es": "Los seis países del Mekong",
+    "it": "I sei paesi del Mekong",
+    "en": "The six Mekong countries",
+    "fr": "Les six pays du Mékong",
+    "pt": "Os seis países do Mekong",
+    "de": "Die sechs Mekong-Länder"
+  },
+  "d": {
+    "es": "Ordena los 6 países del río Mekong del más poblado al menos poblado",
+    "it": "Metti in ordine i 6 paesi del fiume Mekong, dal più popoloso al meno popoloso",
+    "en": "Put the 6 countries of the Mekong River in order, from most to least populous",
+    "fr": "Classe les 6 pays du fleuve Mékong, du plus peuplé au moins peuplé",
+    "pt": "Coloque em ordem os 6 países do rio Mekong, do mais populoso ao menos populoso",
+    "de": "Ordne die 6 Länder am Mekong von der größten zur kleinsten Bevölkerung"
+  },
+  "fonte": {
+    "es": "Del 27 al 29 de diciembre de 2026 se celebra en Guilin (China) la quinta cumbre de la Cooperación Lancang-Mekong.",
+    "it": "Dal 27 al 29 dicembre 2026 si tiene a Guilin (Cina) il quinto vertice della Cooperazione Lancang-Mekong.",
+    "en": "The fifth Lancang-Mekong Cooperation Leaders' Meeting takes place in Guilin, China, from 27 to 29 December 2026.",
+    "fr": "Du 27 au 29 décembre 2026 se tient à Guilin (Chine) le cinquième sommet de la Coopération Lancang-Mékong.",
+    "pt": "De 27 a 29 de dezembro de 2026, realiza-se em Guilin (China) a quinta cúpula da Cooperação Lancang-Mekong.",
+    "de": "Vom 27. bis 29. Dezember 2026 findet in Guilin (China) das fünfte Gipfeltreffen der Lancang-Mekong-Kooperation statt."
+  },
+  "info": {
+    "es": "Del 27 al 29 de diciembre de 2026, los líderes de los seis países del Mekong se reúnen en Guilin, en el sur de China. Su foro de cooperación cumple diez años: nació en 2016. El Mekong, que en China se llama Lancang, nace en la meseta tibetana y recorre más de 4300 km hasta el mar de China Meridional. Une países de tamaños muy distintos: ordénalos del más poblado al menos poblado.",
+    "it": "Dal 27 al 29 dicembre 2026 i leader dei sei paesi del Mekong si riuniscono a Guilin, nel sud della Cina. Il loro forum di cooperazione compie dieci anni: è nato nel 2016. Il Mekong, che in Cina si chiama Lancang, nasce sull'altopiano tibetano e scorre per oltre 4300 km fino al Mar Cinese Meridionale. Unisce paesi di dimensioni molto diverse: mettili in ordine, dal più popoloso al meno popoloso.",
+    "en": "From 27 to 29 December 2026, the leaders of the six Mekong countries meet in Guilin, in southern China. Their cooperation forum turns ten: it was launched in 2016. The Mekong, called the Lancang in China, rises on the Tibetan Plateau and flows for more than 4,300 km to the South China Sea. It links countries of very different sizes: put them in order, from most to least populous.",
+    "fr": "Du 27 au 29 décembre 2026, les dirigeants des six pays du Mékong se réunissent à Guilin, dans le sud de la Chine. Leur forum de coopération a dix ans : il est né en 2016. Le Mékong, appelé Lancang en Chine, prend sa source sur le plateau tibétain et parcourt plus de 4 300 km jusqu'à la mer de Chine méridionale. Il relie des pays de tailles très différentes : classe-les du plus peuplé au moins peuplé.",
+    "pt": "De 27 a 29 de dezembro de 2026, os líderes dos seis países do Mekong se reúnem em Guilin, no sul da China. Seu fórum de cooperação completa dez anos: nasceu em 2016. O Mekong, chamado Lancang na China, nasce no planalto Tibetano e percorre mais de 4.300 km até o mar da China Meridional. Ele une países de tamanhos muito diferentes: coloque-os em ordem, do mais populoso ao menos populoso.",
+    "de": "Vom 27. bis 29. Dezember 2026 treffen sich die Spitzen der sechs Mekong-Länder in Guilin in Südchina. Ihr Kooperationsforum wird zehn Jahre alt: Es entstand 2016. Der Mekong, in China Lancang genannt, entspringt im Hochland von Tibet und fließt über 4300 km bis zum Südchinesischen Meer. Er verbindet sehr unterschiedlich große Länder: Ordne sie von der größten zur kleinsten Bevölkerung."
+  },
+  "chicche": {
+    "es": [
+      "China tiene más de cinco veces la población de los otros cinco países del Mekong juntos: unos 1400 millones de habitantes frente a unos 254 millones.",
+      "En Camboya, el río Tonlé Sap cambia de sentido cada año: con las lluvias, el Mekong crece tanto que empuja el agua hacia atrás, y el lago Tonlé Sap se hace unas cinco veces más grande.",
+      "En el sur de Laos, el Mekong forma las cataratas de Khone Phapheng, consideradas las más anchas del mundo: más de 10 km, entre miles de islas e islotes.",
+      "En junio de 2022 se pescó en el Mekong, en Camboya, una raya gigante de unos 300 kg y casi 4 metros: Guinness la reconoció como el mayor pez de agua dulce registrado. Fue devuelta al río."
+    ],
+    "it": [
+      "La Cina ha più di cinque volte la popolazione degli altri cinque paesi del Mekong messi insieme: circa 1400 milioni di abitanti contro circa 254 milioni.",
+      "In Cambogia il fiume Tonlé Sap cambia direzione ogni anno: con le piogge il Mekong si gonfia tanto da spingere l'acqua all'indietro, e il lago Tonlé Sap diventa circa cinque volte più grande.",
+      "Nel sud del Laos il Mekong forma le cascate di Khone Phapheng, considerate le più larghe del mondo: oltre 10 km, tra migliaia di isole e isolotti.",
+      "Nel giugno 2022 nel Mekong, in Cambogia, fu pescata una razza gigante di circa 300 kg e quasi 4 metri: per il Guinness è il più grande pesce d'acqua dolce mai registrato. Fu poi liberata."
+    ],
+    "en": [
+      "China has more than five times the population of the other five Mekong countries combined: about 1.4 billion people against about 254 million.",
+      "In Cambodia, the Tonlé Sap River changes direction every year: in the rainy season the Mekong swells so much that it pushes the water backwards, and Tonlé Sap Lake grows about five times larger.",
+      "In southern Laos, the Mekong forms the Khone Phapheng Falls, considered the widest in the world: more than 10 km across, among thousands of islands and islets.",
+      "In June 2022 a giant stingray of about 300 kg and almost 4 metres was caught in the Mekong in Cambodia: Guinness recognised it as the largest freshwater fish on record. It was then released."
+    ],
+    "fr": [
+      "La Chine compte plus de cinq fois la population des cinq autres pays du Mékong réunis : environ 1,4 milliard d'habitants contre environ 254 millions.",
+      "Au Cambodge, la rivière Tonlé Sap change de sens chaque année : à la saison des pluies, le Mékong gonfle au point de repousser l'eau en arrière, et le lac Tonlé Sap devient environ cinq fois plus grand.",
+      "Dans le sud du Laos, le Mékong forme les chutes de Khone Phapheng, considérées comme les plus larges du monde : plus de 10 km, parmi des milliers d'îles et d'îlots.",
+      "En juin 2022, une raie géante d'environ 300 kg et près de 4 mètres a été pêchée dans le Mékong, au Cambodge : pour le Guinness, c'est le plus gros poisson d'eau douce recensé. Elle a été relâchée."
+    ],
+    "pt": [
+      "A China tem mais de cinco vezes a população dos outros cinco países do Mekong juntos: cerca de 1,4 bilhão de habitantes contra cerca de 254 milhões.",
+      "No Camboja, o rio Tonlé Sap muda de direção todos os anos: com as chuvas, o Mekong sobe tanto que empurra a água para trás, e o lago Tonlé Sap fica cerca de cinco vezes maior.",
+      "No sul do Laos, o Mekong forma as cataratas de Khone Phapheng, consideradas as mais largas do mundo: mais de 10 km, entre milhares de ilhas e ilhotas.",
+      "Em junho de 2022, uma arraia gigante de cerca de 300 kg e quase 4 metros foi pescada no Mekong, no Camboja: para o Guinness, é o maior peixe de água doce já registrado. Depois, foi solta."
+    ],
+    "de": [
+      "China hat mehr als fünfmal so viele Einwohner wie die anderen fünf Mekong-Länder zusammen: rund 1,4 Milliarden gegenüber rund 254 Millionen.",
+      "In Kambodscha wechselt der Fluss Tonle Sap jedes Jahr die Richtung: In der Regenzeit schwillt der Mekong so stark an, dass er das Wasser zurückdrückt. Der Tonle-Sap-See wird dann etwa fünfmal so groß.",
+      "Im Süden von Laos bildet der Mekong die Khone-Phapheng-Fälle, die als breiteste Wasserfälle der Welt gelten: über 10 km breit, zwischen Tausenden Inseln und Inselchen.",
+      "Im Juni 2022 wurde im Mekong in Kambodscha ein Riesenrochen von rund 300 kg und fast 4 Metern gefangen: laut Guinness der größte je erfasste Süßwasserfisch. Danach kam er wieder frei."
+    ]
+  },
+  "quien": "claude",
+  "hecho": 1798353746344,
+  "motivo": "Notizia: quinto vertice della Cooperazione Lancang-Mekong a Guilin, 27-29/12/2026 (Ministero degli Esteri cinese 23/12; VietnamPlus 27/12, che ricorda anche i 10 anni del forum; Infobae/EFE 27/12). È il vertice multilaterale in corso, neutro e geografico. Scartati: tensioni USA-Cuba, scontri al confine Sudan-Etiopia (Sudan già il 17/12), rientro di Sheikh Hasina in Bangladesh (tema politico e violento), elezioni in Serbia (già il 27/12). Formato «ordina» (prima volta): i paesi sono esattamente sei e molto diversi per popolazione, quindi si vede bene lo squilibrio tra i partner; dopo il g=2 di oggi e il g=3 di ieri. Valori pob in datos.js (milioni): CHN 1407, VNM 102, THA 71.6, MMR 54.9, KHM 17.8, LAO 7.87. Nota: secondo tema di fila legato a un fiume (il 27/12 il Danubio), ma con paesi e formato del tutto diversi; Cina, Laos, Birmania e Vietnam erano legati anche al tema del 26/12. Fonti info e chicche: Wikipedia 'Mekong' (4350 km; altre stime 4909), 'Tonlé Sap' (da 2500-3000 a 16000 km²), 'Khone Phapheng Falls' (10783 m); Guinness World Records 'Largest freshwater fish (specimen)' (13/6/2022, 300 kg, 3,98 m); popolazioni da datos.js."
+}
