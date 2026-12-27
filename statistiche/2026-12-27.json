@@ -1,0 +1,16 @@
+{
+  "data": "2026-12-27",
+  "totali": {
+    "condividi": 1,
+    "da_diretto": 9,
+    "da_ig": 1,
+    "dia_fin": 2,
+    "dia_ini": 2,
+    "giocatori": 1,
+    "pas_fin": 1,
+    "pas_ini": 1,
+    "visitatori": 10
+  },
+  "fonte": "Firebase, nodo statistiche/2026-12-27",
+  "salvato": "2026-12-27T19:18:37Z"
+}
