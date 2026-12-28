@@ -1,0 +1,86 @@
+{
+  "fmt": "daab",
+  "g": 2,
+  "a": "CHE",
+  "b": "NOR",
+  "ids": [
+    "CHE",
+    "DEU",
+    "POL",
+    "RUS",
+    "NOR"
+  ],
+  "t": {
+    "es": "De Suiza a Noruega, por tierra",
+    "it": "Dalla Svizzera alla Norvegia, via terra",
+    "en": "From Switzerland to Norway, by land",
+    "fr": "De la Suisse à la Norvège, par la terre",
+    "pt": "Da Suíça à Noruega, por terra",
+    "de": "Von der Schweiz nach Norwegen, über Land"
+  },
+  "d": {
+    "es": "Ve de Suiza a Noruega pasando solo por países con frontera terrestre, por el camino más corto",
+    "it": "Vai dalla Svizzera alla Norvegia passando solo per paesi confinanti via terra, per la via più breve",
+    "en": "Go from Switzerland to Norway through countries that share a land border, by the shortest route",
+    "fr": "Va de la Suisse à la Norvège en passant par des pays voisins par la terre, au plus court",
+    "pt": "Vá da Suíça à Noruega só por países com fronteira terrestre, pelo caminho mais curto",
+    "de": "Reise von der Schweiz nach Norwegen, nur über Landgrenzen und auf dem kürzesten Weg"
+  },
+  "fonte": {
+    "es": "El 26 de diciembre de 2026, en Viena, los países de la OSCE acordaron las próximas presidencias: en 2027 le tocaría a Noruega.",
+    "it": "Il 26 dicembre 2026, a Vienna, i paesi dell'OSCE si sono accordati sulle prossime presidenze: nel 2027 toccherebbe alla Norvegia.",
+    "en": "On 26 December 2026 in Vienna, OSCE countries agreed on the next chairs of the organisation: Norway would be first, in 2027.",
+    "fr": "Le 26 décembre 2026, à Vienne, les pays de l'OSCE se sont entendus sur les prochaines présidences : la Norvège en 2027.",
+    "pt": "Em 26 de dezembro de 2026, em Viena, os países da OSCE chegaram a um acordo sobre as próximas presidências: em 2027 seria a vez da Noruega.",
+    "de": "Am 26. Dezember 2026 einigten sich die OSZE-Staaten in Wien auf die nächsten Vorsitze: 2027 wäre Norwegen an der Reihe."
+  },
+  "info": {
+    "es": "La OSCE reúne a 57 países para dialogar sobre seguridad y cooperación. El 26 de diciembre de 2026, en Viena, se acordó que Noruega tome el relevo de Suiza en la presidencia el 1 de enero, si ningún país se opone antes del 31 de diciembre. Haz tú también ese viaje: de Suiza a Noruega, de país en país, solo por fronteras terrestres. Los puentes y los barcos no cuentan. ¡Ojo al mapa: el camino más corto puede sorprenderte!",
+    "it": "L'OSCE riunisce 57 paesi per dialogare su sicurezza e cooperazione. Il 26 dicembre 2026, a Vienna, si è deciso che la Norvegia prenda il posto della Svizzera alla presidenza dal 1º gennaio, se nessun paese si oppone entro il 31 dicembre. Fai anche tu questo viaggio: dalla Svizzera alla Norvegia, di paese in paese, solo attraverso confini di terra. Ponti e traghetti non contano. Occhio alla mappa: la via più breve può sorprenderti!",
+    "en": "The OSCE brings together 57 countries to discuss security and cooperation. On 26 December 2026 in Vienna, it was agreed that Norway will take over the chair from Switzerland on 1 January, if no country objects by 31 December. Make the same journey yourself: from Switzerland to Norway, country by country, using land borders only. Bridges and ferries don't count. Picture the map carefully: the shortest route may surprise you!",
+    "fr": "L'OSCE réunit 57 pays pour dialoguer sur la sécurité et la coopération. Le 26 décembre 2026, à Vienne, il a été convenu que la Norvège succède à la Suisse à la présidence le 1er janvier, si aucun pays ne s'y oppose d'ici au 31 décembre. Fais ce voyage toi aussi : de la Suisse à la Norvège, de pays en pays, par les seules frontières terrestres. Ponts et ferries ne comptent pas. Le chemin le plus court peut te surprendre !",
+    "pt": "A OSCE reúne 57 países para dialogar sobre segurança e cooperação. Em 26 de dezembro de 2026, em Viena, ficou acertado que a Noruega assume a presidência no lugar da Suíça em 1º de janeiro, se nenhum país se opuser até 31 de dezembro. Faça você também essa viagem: da Suíça à Noruega, de país em país, só por fronteiras terrestres. Pontes e balsas não contam. Atenção ao mapa: o caminho mais curto pode surpreender!",
+    "de": "In der OSZE sprechen 57 Staaten über Sicherheit und Zusammenarbeit. Am 26. Dezember 2026 wurde in Wien vereinbart, dass Norwegen am 1. Januar den Vorsitz von der Schweiz übernimmt, falls bis zum 31. Dezember kein Staat widerspricht. Mach dieselbe Reise: von der Schweiz nach Norwegen, von Land zu Land, nur über Landgrenzen. Brücken und Fähren zählen nicht. Der kürzeste Weg kann dich überraschen!"
+  },
+  "chicche": {
+    "es": [
+      "El truco del recorrido es Kaliningrado: un territorio ruso a orillas del Báltico, separado del resto de Rusia, entre Polonia y Lituania. Gracias a él, Polonia y Rusia comparten unos 210 km de frontera.",
+      "Noruega y Rusia comparten unos 198 km de frontera terrestre en el extremo norte de Europa, con un solo paso oficial: Storskog, en la carretera E105.",
+      "En Treriksrøysa, donde se tocan Noruega, Finlandia y Rusia, en invierno se juntan tres husos horarios: a pie, en unos pasos, el reloj cambia una o dos horas.",
+      "La OSCE no es solo europea: también participan Estados Unidos, Canadá y Mongolia. Suiza es el primer país que la ha presidido tres veces: 1996, 2014 y 2026."
+    ],
+    "it": [
+      "Il trucco del percorso è Kaliningrad: un territorio russo sul Baltico, separato dal resto della Russia, tra Polonia e Lituania. Grazie a lui Polonia e Russia condividono circa 210 km di confine.",
+      "Norvegia e Russia condividono circa 198 km di confine terrestre nell'estremo nord dell'Europa, con un solo valico ufficiale: Storskog, sulla strada E105.",
+      "A Treriksrøysa, dove si toccano Norvegia, Finlandia e Russia, d'inverno si incontrano tre fusi orari: a piedi, in pochi passi, l'orologio cambia di una o due ore.",
+      "L'OSCE non è solo europea: ne fanno parte anche Stati Uniti, Canada e Mongolia. La Svizzera è il primo paese ad averla presieduta tre volte: 1996, 2014 e 2026."
+    ],
+    "en": [
+      "The key to the route is Kaliningrad: a Russian territory on the Baltic, separated from the rest of Russia, between Poland and Lithuania. It gives Poland and Russia a shared border of about 210 km.",
+      "Norway and Russia share about 198 km of land border in Europe's far north, with a single official crossing point: Storskog, on the E105 road.",
+      "At Treriksrøysa, where Norway, Finland and Russia touch, three time zones meet in winter: a few steps on foot change the clock by one or two hours.",
+      "The OSCE isn't only European: the United States, Canada and Mongolia take part too. Switzerland is the first country to have chaired it three times: 1996, 2014 and 2026."
+    ],
+    "fr": [
+      "La clé du trajet est Kaliningrad : un territoire russe au bord de la Baltique, séparé du reste de la Russie, entre la Pologne et la Lituanie. Il donne à la Pologne et à la Russie environ 210 km de frontière commune.",
+      "La Norvège et la Russie partagent environ 198 km de frontière terrestre dans l'extrême nord de l'Europe, avec un seul point de passage officiel : Storskog, sur la route E105.",
+      "À Treriksrøysa, où se touchent la Norvège, la Finlande et la Russie, trois fuseaux horaires se rencontrent en hiver : en quelques pas, l'heure change d'une ou deux heures.",
+      "L'OSCE n'est pas qu'européenne : les États-Unis, le Canada et la Mongolie en font aussi partie. La Suisse est le premier pays à l'avoir présidée trois fois : 1996, 2014 et 2026."
+    ],
+    "pt": [
+      "O segredo do percurso é Kaliningrado: um território russo no Báltico, separado do resto da Rússia, entre a Polônia e a Lituânia. Graças a ele, Polônia e Rússia têm cerca de 210 km de fronteira.",
+      "Noruega e Rússia compartilham cerca de 198 km de fronteira terrestre no extremo norte da Europa, com um único ponto de passagem oficial: Storskog, na estrada E105.",
+      "Em Treriksrøysa, onde Noruega, Finlândia e Rússia se tocam, três fusos horários se encontram no inverno: a pé, em poucos passos, o relógio muda uma ou duas horas.",
+      "A OSCE não é só europeia: Estados Unidos, Canadá e Mongólia também participam. A Suíça é o primeiro país a presidi-la três vezes: 1996, 2014 e 2026."
+    ],
+    "de": [
+      "Der Schlüssel zur Route ist Kaliningrad: russisches Gebiet an der Ostsee, getrennt vom Rest Russlands, zwischen Polen und Litauen. Dadurch haben Polen und Russland rund 210 km gemeinsame Grenze.",
+      "Norwegen und Russland teilen im äußersten Norden Europas rund 198 km Landgrenze, mit nur einem offiziellen Übergang: Storskog an der Straße E105.",
+      "Am Treriksrøysa, wo sich Norwegen, Finnland und Russland berühren, treffen im Winter drei Zeitzonen aufeinander: Wenige Schritte zu Fuß ändern die Uhrzeit um ein oder zwei Stunden.",
+      "Die OSZE ist nicht nur europäisch: Auch die USA, Kanada und die Mongolei gehören dazu. Die Schweiz hatte als erstes Land dreimal den Vorsitz: 1996, 2014 und 2026."
+    ]
+  },
+  "quien": "claude",
+  "hecho": 1798440452603,
+  "motivo": "Notizia: accordo del 26/12/2026 a Vienna sulle presidenze OSCE 2027-2030 (Norvegia, Azerbaigian, Austria, Armenia), dopo mesi di stallo; Al Jazeera 26/12, Swissinfo ed Euronews 27/12. ATTENZIONE: l'adozione formale arriva il 31/12, se nessuno dei 57 Stati si oppone (procedura di silenzio), quindi testi al condizionale. È la notizia diplomatica più rilevante e neutra; scartati per tono Libano, attacchi in Ucraina, Camerun, Ebola in Congo, tensioni USA-Cuba; Serbia già il 27/12. Formato «daab» (prima volta): il passaggio di consegne Svizzera-Norvegia diventa un viaggio sulla mappa; evita un altro elenco di membri di un'organizzazione dopo il Mekong e un altro «ordina». Distanza minima in FRONTERAS di datos.js: 4 passi, un solo percorso più breve (CHE DEU POL RUS NOR, via Kaliningrad); Danimarca-Svezia non è un confine in datos.js. Difficoltà medio-alta. Fonti info e chicche: osce.org (57 Stati partecipanti; elenco presidenze: Svizzera 1996 e 2014), eda.admin.ch (primo paese alla terza presidenza), sovereignlimits.com (confine Polonia-Russia 210 km), lifeinnorway.net (197,7 km, unico valico Storskog), Atlas Obscura (Treriksrøysa, tre fusi orari quando la Norvegia ha l'ora solare)."
+}
