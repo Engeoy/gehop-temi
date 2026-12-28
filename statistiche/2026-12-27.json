@@ -3,14 +3,18 @@
   "totali": {
     "condividi": 1,
     "da_diretto": 9,
-    "da_ig": 1,
+    "da_ig": 3,
     "dia_fin": 2,
     "dia_ini": 2,
-    "giocatori": 1,
-    "pas_fin": 1,
-    "pas_ini": 1,
-    "visitatori": 10
+    "g2_ini": 1,
+    "g3_ini": 1,
+    "g4_ini": 1,
+    "g5_ini": 2,
+    "giocatori": 2,
+    "pas_fin": 2,
+    "pas_ini": 2,
+    "visitatori": 12
   },
   "fonte": "Firebase, nodo statistiche/2026-12-27",
-  "salvato": "2026-12-27T19:18:37Z"
+  "salvato": "2026-12-28T02:13:42Z"
 }
