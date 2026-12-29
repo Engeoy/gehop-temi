@@ -1,0 +1,93 @@
+{
+ "g": 4,
+ "ids": [
+  "USA",
+  "GBR",
+  "FRA",
+  "RUS",
+  "CHN",
+  "DNK",
+  "GRC",
+  "PAK",
+  "PAN",
+  "SOM",
+  "BHR",
+  "COL",
+  "COD",
+  "LVA",
+  "LBR"
+ ],
+ "t": {
+  "es": "El Consejo de Seguridad de la ONU",
+  "it": "Il Consiglio di Sicurezza dell'ONU",
+  "en": "The UN Security Council",
+  "fr": "Le Conseil de sécurité de l'ONU",
+  "pt": "O Conselho de Segurança da ONU",
+  "de": "Der UN-Sicherheitsrat"
+ },
+ "d": {
+  "es": "Coloca en su país las banderas de los 15 miembros del Consejo de Seguridad en 2026",
+  "it": "Metti sul loro paese le bandiere dei 15 membri del Consiglio di Sicurezza nel 2026",
+  "en": "Place the flags of the 15 Security Council members in 2026 on their countries",
+  "fr": "Place sur leur pays les drapeaux des 15 membres du Conseil de sécurité en 2026",
+  "pt": "Coloque no país certo as bandeiras dos 15 membros do Conselho de Segurança em 2026",
+  "de": "Setze die Flaggen der 15 Mitglieder des Sicherheitsrats 2026 auf ihr Land"
+ },
+ "fonte": {
+  "es": "El Consejo de Seguridad de la ONU fue convocado de urgencia para el 29 de diciembre tras los ataques de Estados Unidos en Cuba.",
+  "it": "Il Consiglio di Sicurezza dell'ONU è stato convocato d'urgenza per il 29 dicembre dopo gli attacchi degli Stati Uniti a Cuba.",
+  "en": "The UN Security Council was called to an emergency meeting on 29 December after the United States' strikes on Cuba.",
+  "fr": "Le Conseil de sécurité de l'ONU a été convoqué en urgence pour le 29 décembre après les frappes des États-Unis à Cuba.",
+  "pt": "O Conselho de Segurança da ONU foi convocado com urgência para 29 de dezembro após os ataques dos Estados Unidos a Cuba.",
+  "de": "Der UN-Sicherheitsrat wurde nach den Angriffen der USA auf Kuba für den 29. Dezember zu einer Dringlichkeitssitzung einberufen."
+ },
+ "info": {
+  "es": "Tras los ataques de Estados Unidos en Cuba del 28 de diciembre de 2026, el Consejo de Seguridad de la ONU fue convocado de urgencia para el día 29 en Nueva York. Es el órgano encargado de la paz y la seguridad internacionales. Tiene 15 miembros: 5 permanentes, con derecho de veto, y 10 elegidos por dos años. Cinco de ellos terminan su mandato el 31 de diciembre. Coloca las 15 banderas en su país.",
+  "it": "Dopo gli attacchi degli Stati Uniti a Cuba del 28 dicembre 2026, il Consiglio di Sicurezza dell'ONU è stato convocato d'urgenza per il 29 a New York. È l'organo che si occupa della pace e della sicurezza internazionali. Ha 15 membri: 5 permanenti, con diritto di veto, e 10 eletti per due anni. Cinque di loro finiscono il mandato il 31 dicembre. Metti le 15 bandiere sul loro paese.",
+  "en": "After the United States' strikes on Cuba on 28 December 2026, the UN Security Council was called to an emergency meeting in New York on the 29th. It is the body responsible for international peace and security. It has 15 members: 5 permanent ones with veto power, and 10 elected for two years. Five of those end their term on 31 December. Place the 15 flags on their countries.",
+  "fr": "Après les frappes des États-Unis à Cuba le 28 décembre 2026, le Conseil de sécurité de l'ONU a été convoqué en urgence pour le 29 à New York. C'est l'organe chargé de la paix et de la sécurité internationales. Il a 15 membres : 5 permanents, avec droit de veto, et 10 élus pour deux ans. Cinq d'entre eux terminent leur mandat le 31 décembre. Place les 15 drapeaux sur leur pays.",
+  "pt": "Após os ataques dos Estados Unidos a Cuba em 28 de dezembro de 2026, o Conselho de Segurança da ONU foi convocado com urgência para o dia 29, em Nova York. É o órgão responsável pela paz e pela segurança internacionais. Tem 15 membros: 5 permanentes, com direito a veto, e 10 eleitos por dois anos. Cinco deles encerram o mandato em 31 de dezembro. Coloque as 15 bandeiras no país certo.",
+  "de": "Nach den Angriffen der USA auf Kuba am 28. Dezember 2026 wurde der UN-Sicherheitsrat für den 29. zu einer Dringlichkeitssitzung in New York einberufen. Er ist für Frieden und Sicherheit in der Welt zuständig. Er hat 15 Mitglieder: 5 ständige mit Vetorecht und 10 für zwei Jahre gewählte. Für fünf davon endet die Amtszeit am 31. Dezember. Setze die 15 Flaggen auf ihr Land."
+ },
+ "quien": "claude",
+ "hecho": 1798527145707,
+ "chicche": {
+  "es": [
+   "La presidencia del Consejo cambia cada mes, siguiendo el orden alfabético de los nombres de los países en inglés. En diciembre de 2026 le toca a Liberia.",
+   "Letonia entró en el Consejo por primera vez en 2026, y Kirguistán lo hará el 1 de enero de 2027. Más de 50 países de la ONU nunca han formado parte de él.",
+   "La sala del Consejo en Nueva York es obra de un arquitecto noruego, Arnstein Arneberg. Una gran pintura de Per Krohg muestra un fénix que renace de sus cenizas.",
+   "Cada enero, los nuevos miembros colocan su bandera junto a la sala del Consejo. La ceremonia es reciente: la introdujo Kazajistán en enero de 2018."
+  ],
+  "it": [
+   "La presidenza del Consiglio cambia ogni mese, seguendo l'ordine alfabetico dei nomi dei paesi in inglese. A dicembre 2026 tocca alla Liberia.",
+   "La Lettonia è entrata nel Consiglio per la prima volta nel 2026; il Kirghizistan lo farà il 1º gennaio 2027. Più di 50 paesi dell'ONU non ne hanno mai fatto parte.",
+   "La sala del Consiglio a New York è opera di un architetto norvegese, Arnstein Arneberg. Un grande dipinto di Per Krohg mostra una fenice che rinasce dalle ceneri.",
+   "Ogni gennaio i nuovi membri sistemano la loro bandiera accanto alla sala del Consiglio. La cerimonia è recente: l'ha introdotta il Kazakistan nel gennaio 2018."
+  ],
+  "en": [
+   "The Council's presidency changes every month, following the alphabetical order of the countries' names in English. In December 2026 it is Liberia's turn.",
+   "Latvia joined the Council for the first time in 2026, and Kyrgyzstan will do so on 1 January 2027. More than 50 UN countries have never been members.",
+   "The Council's chamber in New York was designed by a Norwegian architect, Arnstein Arneberg. A large painting by Per Krohg shows a phoenix rising from the ashes.",
+   "Every January, the new members install their flags next to the Council's chamber. The ceremony is recent: Kazakhstan introduced it in January 2018."
+  ],
+  "fr": [
+   "La présidence du Conseil change chaque mois, selon l'ordre alphabétique des noms des pays en anglais. En décembre 2026, c'est le tour du Liberia.",
+   "La Lettonie est entrée au Conseil pour la première fois en 2026 ; le Kirghizistan le fera le 1er janvier 2027. Plus de 50 pays de l'ONU n'en ont jamais fait partie.",
+   "La salle du Conseil à New York est l'œuvre d'un architecte norvégien, Arnstein Arneberg. Une grande peinture de Per Krohg montre un phénix qui renaît de ses cendres.",
+   "Chaque mois de janvier, les nouveaux membres installent leur drapeau près de la salle du Conseil. La cérémonie est récente : le Kazakhstan l'a introduite en janvier 2018."
+  ],
+  "pt": [
+   "A presidência do Conselho muda todo mês, seguindo a ordem alfabética dos nomes dos países em inglês. Em dezembro de 2026 é a vez da Libéria.",
+   "A Letônia entrou no Conselho pela primeira vez em 2026, e o Quirguistão fará o mesmo em 1º de janeiro de 2027. Mais de 50 países da ONU nunca fizeram parte dele.",
+   "A sala do Conselho em Nova York foi projetada por um arquiteto norueguês, Arnstein Arneberg. Uma grande pintura de Per Krohg mostra uma fênix renascendo das cinzas.",
+   "Todo mês de janeiro, os novos membros instalam sua bandeira ao lado da sala do Conselho. A cerimônia é recente: foi criada pelo Cazaquistão em janeiro de 2018."
+  ],
+  "de": [
+   "Der Vorsitz im Rat wechselt jeden Monat, in alphabetischer Reihenfolge der englischen Ländernamen. Im Dezember 2026 ist Liberia an der Reihe.",
+   "Lettland kam 2026 zum ersten Mal in den Rat, Kirgisistan folgt am 1. Januar 2027. Mehr als 50 UN-Länder waren noch nie Mitglied.",
+   "Den Ratssaal in New York entwarf ein norwegischer Architekt, Arnstein Arneberg. Ein großes Gemälde von Per Krohg zeigt einen Phönix, der aus der Asche aufsteigt.",
+   "Jeden Januar stellen die neuen Mitglieder ihre Flagge beim Ratssaal auf. Die Zeremonie ist noch jung: Kasachstan führte sie im Januar 2018 ein."
+  ]
+ },
+ "motivo": "Notizia dominante del 28-29/12/2026: attacchi USA su obiettivi militari all'Avana e riunione d'urgenza del Consiglio di Sicurezza ONU, convocata per il 29/12 alle 10 di New York (Xinhua, Khaama Press, Euronews). Al momento della scrittura la riunione non si era ancora tenuta: i testi dicono solo «convocato». Impostazione istituzionale e geografica, senza Cuba né l'attacco come oggetto del gioco e senza giudizi. Scartati: calca in Camerun e crolli a Istanbul e Leverkusen (disastri), risultato delle elezioni in Serbia (già il 27/12). Formato g=4: ultimo uso il 25/12, ieri era «daab»; mostra come i 15 membri sono distribuiti nel mondo e, dando le bandiere, non richiede di conoscere già l'elenco. L'ONU era già nel tema del 19/12 (segretari generali), ma con criterio diverso; l'OSCE del 29/12 era solo lo spunto di un percorso. Elenco 2026: 5 permanenti; DNK GRC PAK PAN SOM fino al 31/12/2026; BHR COL COD LVA LBR fino al 2027. ATTENZIONE: dal 1/1/2027 entrano AUT KGZ PRT TTO ZWE. Fonti: press.un.org GA/12762 (elezione, uscenti, Kirghizistan prima volta); news.un.org 1166697 (membri 2026, Lettonia prima volta, oltre 50 paesi mai membri); Wikipedia 'Presidency of the UN Security Council' (ordine alfabetico inglese, Liberia a dicembre); norway.no (sala di Arneberg, dipinto di Krohg); dknews.kz (cerimonia delle bandiere, Kazakistan, gennaio 2018)."
+}
