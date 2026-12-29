@@ -1,0 +1,21 @@
+{
+  "data": "2026-12-28",
+  "totali": {
+    "da_diretto": 39,
+    "da_ig": 11,
+    "dia_fin": 2,
+    "dia_ini": 2,
+    "g2_fin": 4,
+    "g2_ini": 5,
+    "g3_fin": 13,
+    "g3_ini": 20,
+    "g4_ini": 1,
+    "giocatori": 6,
+    "pas_fin": 2,
+    "pas_ini": 5,
+    "tornati": 2,
+    "visitatori": 43
+  },
+  "fonte": "Firebase, nodo statistiche/2026-12-28",
+  "salvato": "2026-12-29T03:08:04Z"
+}
