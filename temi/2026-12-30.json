@@ -1,93 +1,111 @@
 {
  "g": 4,
  "ids": [
-  "USA",
-  "GBR",
-  "FRA",
-  "RUS",
-  "CHN",
-  "DNK",
-  "GRC",
-  "PAK",
+  "MEX",
+  "CUB",
+  "HTI",
+  "DOM",
+  "NIC",
   "PAN",
-  "SOM",
-  "BHR",
-  "COL",
-  "COD",
-  "LVA",
-  "LBR"
+  "GRD",
+  "VEN",
+  "LBY",
+  "DZA",
+  "SDN",
+  "GBR",
+  "ESP",
+  "DEU",
+  "AUT",
+  "HUN",
+  "ITA",
+  "BGR",
+  "ROU",
+  "SRB",
+  "RUS",
+  "IRQ",
+  "IRN",
+  "AFG",
+  "SYR",
+  "YEM",
+  "JPN",
+  "CHN",
+  "KOR",
+  "PRK",
+  "VNM",
+  "KHM",
+  "PHL"
  ],
  "t": {
-  "es": "El Consejo de Seguridad de la ONU",
-  "it": "Il Consiglio di Sicurezza dell'ONU",
-  "en": "The UN Security Council",
-  "fr": "Le Conseil de sécurité de l'ONU",
-  "pt": "O Conselho de Segurança da ONU",
-  "de": "Der UN-Sicherheitsrat"
+  "es": "Países atacados por Estados Unidos desde 1800",
+  "it": "Paesi attaccati dagli Stati Uniti dal 1800",
+  "en": "Countries attacked by the United States since 1800",
+  "fr": "Pays attaqués par les États-Unis depuis 1800",
+  "pt": "Países atacados pelos Estados Unidos desde 1800",
+  "de": "Von den USA seit 1800 angegriffene Länder"
  },
  "d": {
-  "es": "Coloca en su país las banderas de los 15 miembros del Consejo de Seguridad en 2026",
-  "it": "Metti sul loro paese le bandiere dei 15 membri del Consiglio di Sicurezza nel 2026",
-  "en": "Place the flags of the 15 Security Council members in 2026 on their countries",
-  "fr": "Place sur leur pays les drapeaux des 15 membres du Conseil de sécurité en 2026",
-  "pt": "Coloque no país certo as bandeiras dos 15 membros do Conselho de Segurança em 2026",
-  "de": "Setze die Flaggen der 15 Mitglieder des Sicherheitsrats 2026 auf ihr Land"
+  "es": "Coloca en su país las banderas de 33 estados atacados o invadidos por Estados Unidos desde 1800",
+  "it": "Metti sul loro paese le bandiere di 33 stati attaccati o invasi dagli Stati Uniti dal 1800",
+  "en": "Place the flags of 33 states attacked or invaded by the United States since 1800 on their countries",
+  "fr": "Place sur leur pays les drapeaux de 33 États attaqués ou envahis par les États-Unis depuis 1800",
+  "pt": "Coloque no país certo as bandeiras de 33 Estados atacados ou invadidos pelos EUA desde 1800",
+  "de": "Setze die Flaggen von 33 Staaten, die die USA seit 1800 angriffen oder besetzten, auf ihr Land"
  },
  "fonte": {
-  "es": "El Consejo de Seguridad de la ONU fue convocado de urgencia para el 29 de diciembre tras los ataques de Estados Unidos en Cuba.",
-  "it": "Il Consiglio di Sicurezza dell'ONU è stato convocato d'urgenza per il 29 dicembre dopo gli attacchi degli Stati Uniti a Cuba.",
-  "en": "The UN Security Council was called to an emergency meeting on 29 December after the United States' strikes on Cuba.",
-  "fr": "Le Conseil de sécurité de l'ONU a été convoqué en urgence pour le 29 décembre après les frappes des États-Unis à Cuba.",
-  "pt": "O Conselho de Segurança da ONU foi convocado com urgência para 29 de dezembro após os ataques dos Estados Unidos a Cuba.",
-  "de": "Der UN-Sicherheitsrat wurde nach den Angriffen der USA auf Kuba für den 29. Dezember zu einer Dringlichkeitssitzung einberufen."
+  "es": "El 28 de diciembre de 2026 Estados Unidos atacó objetivos militares en La Habana, la capital de Cuba.",
+  "it": "Il 28 dicembre 2026 gli Stati Uniti hanno attaccato obiettivi militari all'Avana, la capitale di Cuba.",
+  "en": "On 28 December 2026 the United States attacked military targets in Havana, the capital of Cuba.",
+  "fr": "Le 28 décembre 2026, les États-Unis ont attaqué des cibles militaires à La Havane, la capitale de Cuba.",
+  "pt": "Em 28 de dezembro de 2026, os Estados Unidos atacaram alvos militares em Havana, a capital de Cuba.",
+  "de": "Am 28. Dezember 2026 griffen die USA militärische Ziele in Havanna an, der Hauptstadt Kubas."
  },
  "info": {
-  "es": "Tras los ataques de Estados Unidos en Cuba del 28 de diciembre de 2026, el Consejo de Seguridad de la ONU fue convocado de urgencia para el día 29 en Nueva York. Es el órgano encargado de la paz y la seguridad internacionales. Tiene 15 miembros: 5 permanentes, con derecho de veto, y 10 elegidos por dos años. Cinco de ellos terminan su mandato el 31 de diciembre. Coloca las 15 banderas en su país.",
-  "it": "Dopo gli attacchi degli Stati Uniti a Cuba del 28 dicembre 2026, il Consiglio di Sicurezza dell'ONU è stato convocato d'urgenza per il 29 a New York. È l'organo che si occupa della pace e della sicurezza internazionali. Ha 15 membri: 5 permanenti, con diritto di veto, e 10 eletti per due anni. Cinque di loro finiscono il mandato il 31 dicembre. Metti le 15 bandiere sul loro paese.",
-  "en": "After the United States' strikes on Cuba on 28 December 2026, the UN Security Council was called to an emergency meeting in New York on the 29th. It is the body responsible for international peace and security. It has 15 members: 5 permanent ones with veto power, and 10 elected for two years. Five of those end their term on 31 December. Place the 15 flags on their countries.",
-  "fr": "Après les frappes des États-Unis à Cuba le 28 décembre 2026, le Conseil de sécurité de l'ONU a été convoqué en urgence pour le 29 à New York. C'est l'organe chargé de la paix et de la sécurité internationales. Il a 15 membres : 5 permanents, avec droit de veto, et 10 élus pour deux ans. Cinq d'entre eux terminent leur mandat le 31 décembre. Place les 15 drapeaux sur leur pays.",
-  "pt": "Após os ataques dos Estados Unidos a Cuba em 28 de dezembro de 2026, o Conselho de Segurança da ONU foi convocado com urgência para o dia 29, em Nova York. É o órgão responsável pela paz e pela segurança internacionais. Tem 15 membros: 5 permanentes, com direito a veto, e 10 eleitos por dois anos. Cinco deles encerram o mandato em 31 de dezembro. Coloque as 15 bandeiras no país certo.",
-  "de": "Nach den Angriffen der USA auf Kuba am 28. Dezember 2026 wurde der UN-Sicherheitsrat für den 29. zu einer Dringlichkeitssitzung in New York einberufen. Er ist für Frieden und Sicherheit in der Welt zuständig. Er hat 15 Mitglieder: 5 ständige mit Vetorecht und 10 für zwei Jahre gewählte. Für fünf davon endet die Amtszeit am 31. Dezember. Setze die 15 Flaggen auf ihr Land."
+  "es": "El 28 de diciembre de 2026 Estados Unidos atacó objetivos militares en La Habana. Washington habla de una amenaza directa; para Cuba y el secretario general de la ONU, el ataque viola el derecho internacional. Desde 1800 Estados Unidos ha atacado o invadido muchos estados, en contextos muy distintos: guerras declaradas, guerras mundiales, ocupaciones, bombardeos. Coloca 33 banderas en su país.",
+  "it": "Il 28 dicembre 2026 gli Stati Uniti hanno attaccato obiettivi militari all'Avana. Washington parla di una minaccia diretta; per Cuba e per il segretario generale dell'ONU l'attacco viola il diritto internazionale. Dal 1800 gli Stati Uniti hanno attaccato o invaso molti stati, in contesti molto diversi: guerre dichiarate, guerre mondiali, occupazioni, bombardamenti. Metti 33 bandiere sul loro paese.",
+  "en": "On 28 December 2026 the United States attacked military targets in Havana. Washington speaks of a direct threat; Cuba and the UN Secretary-General say the attack violates international law. Since 1800 the United States has attacked or invaded many states, in very different contexts: declared wars, world wars, occupations, bombings. Place 33 flags on their countries.",
+  "fr": "Le 28 décembre 2026, les États-Unis ont attaqué des cibles militaires à La Havane. Washington parle d'une menace directe ; pour Cuba et le secrétaire général de l'ONU, l'attaque viole le droit international. Depuis 1800, les États-Unis ont attaqué ou envahi de nombreux États, dans des contextes très différents : guerres déclarées, guerres mondiales, occupations, bombardements. Place 33 drapeaux sur leur pays.",
+  "pt": "Em 28 de dezembro de 2026, os EUA atacaram alvos militares em Havana. Washington fala em ameaça direta; para Cuba e o secretário-geral da ONU, o ataque viola o direito internacional. Desde 1800, os EUA atacaram ou invadiram muitos Estados, em contextos muito diferentes: guerras declaradas, guerras mundiais, ocupações, bombardeios. Coloque 33 bandeiras no país certo.",
+  "de": "Am 28. Dezember 2026 griffen die USA militärische Ziele in Havanna an. Washington spricht von einer direkten Bedrohung; für Kuba und den UN-Generalsekretär verletzt der Angriff das Völkerrecht. Seit 1800 haben die USA viele Staaten angegriffen oder besetzt, in sehr verschiedenen Zusammenhängen: erklärte Kriege, Weltkriege, Besatzungen, Bombardierungen. Setze 33 Flaggen auf ihr Land."
  },
  "quien": "claude",
- "hecho": 1798527145707,
+ "hecho": 1798537731769,
  "chicche": {
   "es": [
-   "La presidencia del Consejo cambia cada mes, siguiendo el orden alfabético de los nombres de los países en inglés. En diciembre de 2026 le toca a Liberia.",
-   "Letonia entró en el Consejo por primera vez en 2026, y Kirguistán lo hará el 1 de enero de 2027. Más de 50 países de la ONU nunca han formado parte de él.",
-   "La sala del Consejo en Nueva York es obra de un arquitecto noruego, Arnstein Arneberg. Una gran pintura de Per Krohg muestra un fénix que renace de sus cenizas.",
-   "Cada enero, los nuevos miembros colocan su bandera junto a la sala del Consejo. La ceremonia es reciente: la introdujo Kazajistán en enero de 2018."
+   "El Congreso de Estados Unidos ha declarado formalmente la guerra solo 11 veces, en cinco guerras. La última fue en junio de 1942, contra Bulgaria, Hungría y Rumanía.",
+   "El himno de los marines de Estados Unidos nombra «las costas de Trípoli»: recuerda la batalla de Derna, en la actual Libia, del 27 de abril de 1805.",
+   "En 1871 una fuerza naval de Estados Unidos tomó cinco fuertes en Corea. Once años después, en 1882, los dos países firmaron el primer tratado de Corea con un país occidental.",
+   "Con la guerra de 1846-1848, México perdió más de la mitad de su territorio, que pasó a Estados Unidos: también la actual California."
   ],
   "it": [
-   "La presidenza del Consiglio cambia ogni mese, seguendo l'ordine alfabetico dei nomi dei paesi in inglese. A dicembre 2026 tocca alla Liberia.",
-   "La Lettonia è entrata nel Consiglio per la prima volta nel 2026; il Kirghizistan lo farà il 1º gennaio 2027. Più di 50 paesi dell'ONU non ne hanno mai fatto parte.",
-   "La sala del Consiglio a New York è opera di un architetto norvegese, Arnstein Arneberg. Un grande dipinto di Per Krohg mostra una fenice che rinasce dalle ceneri.",
-   "Ogni gennaio i nuovi membri sistemano la loro bandiera accanto alla sala del Consiglio. La cerimonia è recente: l'ha introdotta il Kazakistan nel gennaio 2018."
+   "Il Congresso degli Stati Uniti ha dichiarato formalmente guerra solo 11 volte, in cinque guerre. L'ultima fu nel giugno 1942, contro Bulgaria, Ungheria e Romania.",
+   "L'inno dei marines statunitensi nomina «le coste di Tripoli»: ricorda la battaglia di Derna, nell'attuale Libia, del 27 aprile 1805.",
+   "Nel 1871 una forza navale statunitense conquistò cinque forti in Corea. Undici anni dopo, nel 1882, i due paesi firmarono il primo trattato della Corea con un paese occidentale.",
+   "Con la guerra del 1846-1848 il Messico perse più di metà del suo territorio, che passò agli Stati Uniti: anche l'attuale California."
   ],
   "en": [
-   "The Council's presidency changes every month, following the alphabetical order of the countries' names in English. In December 2026 it is Liberia's turn.",
-   "Latvia joined the Council for the first time in 2026, and Kyrgyzstan will do so on 1 January 2027. More than 50 UN countries have never been members.",
-   "The Council's chamber in New York was designed by a Norwegian architect, Arnstein Arneberg. A large painting by Per Krohg shows a phoenix rising from the ashes.",
-   "Every January, the new members install their flags next to the Council's chamber. The ceremony is recent: Kazakhstan introduced it in January 2018."
+   "The US Congress has formally declared war only 11 times, in five wars. The last was in June 1942, against Bulgaria, Hungary and Romania.",
+   "The US Marines' Hymn mentions \"the shores of Tripoli\": it recalls the Battle of Derna, in present-day Libya, on 27 April 1805.",
+   "In 1871 a US naval force captured five forts in Korea. Eleven years later, in 1882, the two countries signed Korea's first treaty with a Western country.",
+   "With the war of 1846-1848, Mexico lost more than half of its territory to the United States, including present-day California."
   ],
   "fr": [
-   "La présidence du Conseil change chaque mois, selon l'ordre alphabétique des noms des pays en anglais. En décembre 2026, c'est le tour du Liberia.",
-   "La Lettonie est entrée au Conseil pour la première fois en 2026 ; le Kirghizistan le fera le 1er janvier 2027. Plus de 50 pays de l'ONU n'en ont jamais fait partie.",
-   "La salle du Conseil à New York est l'œuvre d'un architecte norvégien, Arnstein Arneberg. Une grande peinture de Per Krohg montre un phénix qui renaît de ses cendres.",
-   "Chaque mois de janvier, les nouveaux membres installent leur drapeau près de la salle du Conseil. La cérémonie est récente : le Kazakhstan l'a introduite en janvier 2018."
+   "Le Congrès des États-Unis n'a déclaré formellement la guerre que 11 fois, dans cinq guerres. La dernière fois en juin 1942, contre la Bulgarie, la Hongrie et la Roumanie.",
+   "L'hymne des Marines américains cite « les rivages de Tripoli » : il rappelle la bataille de Derna, dans l'actuelle Libye, le 27 avril 1805.",
+   "En 1871, une force navale américaine prit cinq forts en Corée. Onze ans plus tard, en 1882, les deux pays signèrent le premier traité de la Corée avec un pays occidental.",
+   "Avec la guerre de 1846-1848, le Mexique perdit plus de la moitié de son territoire au profit des États-Unis, dont l'actuelle Californie."
   ],
   "pt": [
-   "A presidência do Conselho muda todo mês, seguindo a ordem alfabética dos nomes dos países em inglês. Em dezembro de 2026 é a vez da Libéria.",
-   "A Letônia entrou no Conselho pela primeira vez em 2026, e o Quirguistão fará o mesmo em 1º de janeiro de 2027. Mais de 50 países da ONU nunca fizeram parte dele.",
-   "A sala do Conselho em Nova York foi projetada por um arquiteto norueguês, Arnstein Arneberg. Uma grande pintura de Per Krohg mostra uma fênix renascendo das cinzas.",
-   "Todo mês de janeiro, os novos membros instalam sua bandeira ao lado da sala do Conselho. A cerimônia é recente: foi criada pelo Cazaquistão em janeiro de 2018."
+   "O Congresso dos EUA declarou guerra formalmente apenas 11 vezes, em cinco guerras. A última foi em junho de 1942, contra Bulgária, Hungria e Romênia.",
+   "O hino dos fuzileiros navais dos EUA cita \"as costas de Trípoli\": lembra a batalha de Derna, na atual Líbia, em 27 de abril de 1805.",
+   "Em 1871, uma força naval dos EUA tomou cinco fortes na Coreia. Onze anos depois, em 1882, os dois países assinaram o primeiro tratado da Coreia com um país ocidental.",
+   "Com a guerra de 1846-1848, o México perdeu mais da metade de seu território para os Estados Unidos, incluindo a atual Califórnia."
   ],
   "de": [
-   "Der Vorsitz im Rat wechselt jeden Monat, in alphabetischer Reihenfolge der englischen Ländernamen. Im Dezember 2026 ist Liberia an der Reihe.",
-   "Lettland kam 2026 zum ersten Mal in den Rat, Kirgisistan folgt am 1. Januar 2027. Mehr als 50 UN-Länder waren noch nie Mitglied.",
-   "Den Ratssaal in New York entwarf ein norwegischer Architekt, Arnstein Arneberg. Ein großes Gemälde von Per Krohg zeigt einen Phönix, der aus der Asche aufsteigt.",
-   "Jeden Januar stellen die neuen Mitglieder ihre Flagge beim Ratssaal auf. Die Zeremonie ist noch jung: Kasachstan führte sie im Januar 2018 ein."
+   "Der US-Kongress hat nur elfmal formell den Krieg erklärt, in fünf Kriegen. Zuletzt im Juni 1942 gegen Bulgarien, Ungarn und Rumänien.",
+   "Die Hymne der US-Marines nennt „die Küste von Tripolis“: Sie erinnert an die Schlacht von Derna im heutigen Libyen am 27. April 1805.",
+   "1871 eroberte eine US-Flotte fünf Festungen in Korea. Elf Jahre später, 1882, schlossen beide Länder Koreas ersten Vertrag mit einem westlichen Land.",
+   "Im Krieg von 1846-1848 verlor Mexiko mehr als die Hälfte seines Gebiets an die USA, darunter das heutige Kalifornien."
   ]
  },
- "motivo": "Notizia dominante del 28-29/12/2026: attacchi USA su obiettivi militari all'Avana e riunione d'urgenza del Consiglio di Sicurezza ONU, convocata per il 29/12 alle 10 di New York (Xinhua, Khaama Press, Euronews). Al momento della scrittura la riunione non si era ancora tenuta: i testi dicono solo «convocato». Impostazione istituzionale e geografica, senza Cuba né l'attacco come oggetto del gioco e senza giudizi. Scartati: calca in Camerun e crolli a Istanbul e Leverkusen (disastri), risultato delle elezioni in Serbia (già il 27/12). Formato g=4: ultimo uso il 25/12, ieri era «daab»; mostra come i 15 membri sono distribuiti nel mondo e, dando le bandiere, non richiede di conoscere già l'elenco. L'ONU era già nel tema del 19/12 (segretari generali), ma con criterio diverso; l'OSCE del 29/12 era solo lo spunto di un percorso. Elenco 2026: 5 permanenti; DNK GRC PAK PAN SOM fino al 31/12/2026; BHR COL COD LVA LBR fino al 2027. ATTENZIONE: dal 1/1/2027 entrano AUT KGZ PRT TTO ZWE. Fonti: press.un.org GA/12762 (elezione, uscenti, Kirghizistan prima volta); news.un.org 1166697 (membri 2026, Lettonia prima volta, oltre 50 paesi mai membri); Wikipedia 'Presidency of the UN Security Council' (ordine alfabetico inglese, Liberia a dicembre); norway.no (sala di Arneberg, dipinto di Krohg); dknews.kz (cerimonia delle bandiere, Kazakistan, gennaio 2018)."
+ "motivo": "Tema chiesto da Giorgio/Eva il 29/12/2026 al posto del Consiglio di Sicurezza ONU. Notizia: attacco USA su obiettivi militari all'Avana (28/12/2026). CRITERIO: stati di oggi contro i quali (forze, governo o territorio) gli USA hanno condotto un attacco armato, un'invasione o un'occupazione dal 1800, dichiarazioni di guerra comprese. Anni di riferimento: MEX 1846 e 1914; CUB 2026; HTI 1915; DOM 1916 e 1965; NIC 1854 e 1912; PAN 1989; GRD 1983; VEN 2026; LBY 1801-05, 1986, 2011; DZA 1815; SDN 1998; GBR 1812; ESP 1898; DEU 1917 e 1941; AUT 1917 e seconda guerra mondiale; HUN, BGR, ROU 1942; ITA 1941; SRB 1999; RUS 1918-20; IRQ 1991 e 2003; IRN 2025-26; AFG 1998 e 2001; SYR 2017-18; YEM 2025; JPN 1941; CHN 1900 e Corea; KOR 1871; PRK 1950; VNM; KHM 1970; PHL 1899. ESCLUSI: paesi occupati e poi liberati nelle guerre mondiali (es. Francia, Belgio, Marocco e Tunisia sotto Vichy); operazioni con l'accordo, anche parziale o discusso, del governo locale (Nigeria, Ecuador, Somalia, Laos, Pakistan, Libano, Bosnia); territori che allora erano colonie o comunità locali (Canada 1812, Sumatra 1832); Kosovo e Montenegro (1999, allora parte della Jugoslavia, qui rappresentata dalla Serbia). Per questo i testi dicono «33 stati» e non «tutti». Formato g=4: le bandiere sono date, quindi nessuno perde vite scrivendo un paese dal criterio discutibile. Fonti: US Navy/CRS 'Use of Armed Forces Abroad 1798-2004'; Senate.gov (11 dichiarazioni di guerra); CFR (attacchi 2025-26; Corea 1871 e 1882); Wikipedia 'List of US invasions of Latin American countries' (Messico, Haiti, Venezuela); Clash Report, Amexi e The Standard (Cuba, 28/12/2026; reazioni di Cuba e Guterres); Naval History (Derna 1805); GUERRAS in datos.js."
 }
