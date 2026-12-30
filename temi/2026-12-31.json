@@ -1,0 +1,92 @@
+{
+ "g": 3,
+ "ids": [
+  "ATG",
+  "BHS",
+  "BRB",
+  "BLZ",
+  "DMA",
+  "GRD",
+  "GUY",
+  "HTI",
+  "JAM",
+  "KNA",
+  "LCA",
+  "VCT",
+  "SUR",
+  "TTO"
+ ],
+ "t": {
+  "es": "Las banderas de la Comunidad del Caribe",
+  "it": "Le bandiere della Comunità caraibica",
+  "en": "Flags of the Caribbean Community",
+  "fr": "Les drapeaux de la Communauté caribéenne",
+  "pt": "As bandeiras da Comunidade do Caribe",
+  "de": "Die Flaggen der Karibischen Gemeinschaft"
+ },
+ "d": {
+  "es": "Reconoce las banderas de los 14 estados independientes miembros de la CARICOM",
+  "it": "Riconosci le bandiere dei 14 stati indipendenti membri della CARICOM",
+  "en": "Recognise the flags of the 14 independent states that are members of CARICOM",
+  "fr": "Reconnais les drapeaux des 14 États indépendants membres de la CARICOM",
+  "pt": "Reconheça as bandeiras dos 14 Estados independentes membros da CARICOM",
+  "de": "Erkenne die Flaggen der 14 unabhängigen Staaten, die Mitglied der CARICOM sind"
+ },
+ "fonte": {
+  "es": "Tras el ataque de Estados Unidos a La Habana del 28 de diciembre de 2026, la CARICOM pidió moderación y ofreció facilitar el diálogo.",
+  "it": "Dopo l'attacco degli Stati Uniti all'Avana del 28 dicembre 2026, la CARICOM ha chiesto moderazione e si è offerta di facilitare il dialogo.",
+  "en": "After the US attack on Havana on 28 December 2026, CARICOM called for restraint and offered to facilitate dialogue.",
+  "fr": "Après l'attaque des États-Unis contre La Havane le 28 décembre 2026, la CARICOM a appelé à la retenue et proposé de faciliter le dialogue.",
+  "pt": "Após o ataque dos EUA a Havana em 28 de dezembro de 2026, a CARICOM pediu moderação e se ofereceu para facilitar o diálogo.",
+  "de": "Nach dem US-Angriff auf Havanna am 28. Dezember 2026 rief die CARICOM zur Zurückhaltung auf und bot an, den Dialog zu erleichtern."
+ },
+ "info": {
+  "es": "El 28 de diciembre de 2026 Estados Unidos atacó La Habana: Washington habla de una amenaza militar, Cuba lo niega. La Comunidad del Caribe (CARICOM), de la que Cuba no es miembro, lamentó el ataque y ofreció facilitar el diálogo; un miembro se desmarcó y otro se reservó su posición. Nacida en 1973, reúne sobre todo islas, pero no solo. Reconoce las banderas de sus 14 estados independientes.",
+  "it": "Il 28 dicembre 2026 gli Stati Uniti hanno attaccato L'Avana: Washington parla di una minaccia militare, Cuba lo nega. La Comunità caraibica (CARICOM), di cui Cuba non è membro, si è rammaricata dell'attacco e si è offerta di facilitare il dialogo; un membro si è dissociato e un altro si è riservato la posizione. Nata nel 1973, riunisce soprattutto isole, ma non solo. Riconosci le bandiere dei suoi 14 stati indipendenti.",
+  "en": "On 28 December 2026 the United States attacked Havana: Washington speaks of a military threat, Cuba denies it. The Caribbean Community (CARICOM), of which Cuba is not a member, regretted the attack and offered to facilitate dialogue; one member dissociated itself and another reserved its position. Founded in 1973, it brings together mostly islands, but not only. Recognise the flags of its 14 independent states.",
+  "fr": "Le 28 décembre 2026, les États-Unis ont attaqué La Havane : Washington parle d'une menace militaire, Cuba dément. La Communauté caribéenne (CARICOM), dont Cuba n'est pas membre, a regretté l'attaque et proposé de faciliter le dialogue ; un membre s'est désolidarisé, un autre a réservé sa position. Née en 1973, elle réunit surtout des îles, mais pas seulement. Reconnais les drapeaux de ses 14 États indépendants.",
+  "pt": "Em 28 de dezembro de 2026, os EUA atacaram Havana: Washington fala em ameaça militar, Cuba nega. A Comunidade do Caribe (CARICOM), da qual Cuba não é membro, lamentou o ataque e se ofereceu para facilitar o diálogo; um membro se dissociou e outro reservou sua posição. Criada em 1973, reúne sobretudo ilhas, mas não só. Reconheça as bandeiras dos seus 14 Estados independentes.",
+  "de": "Am 28. Dezember 2026 griffen die USA Havanna an: Washington spricht von einer militärischen Bedrohung, Kuba bestreitet das. Die Karibische Gemeinschaft (CARICOM), der Kuba nicht angehört, bedauerte den Angriff und bot an, den Dialog zu erleichtern; ein Mitglied distanzierte sich, ein anderes behielt sich seine Position vor. Sie entstand 1973 und vereint vor allem Inseln. Erkenne die Flaggen ihrer 14 unabhängigen Staaten."
+ },
+ "quien": "claude",
+ "hecho": 1798613590187,
+ "chicche": {
+  "es": [
+   "El 8 de diciembre de 1972, Barbados, Guyana, Jamaica y Trinidad y Tobago establecieron a la vez relaciones diplomáticas con Cuba. Cada 8 de diciembre se celebra el Día CARICOM-Cuba.",
+   "La bandera de Jamaica es la única de un estado soberano sin rojo, blanco ni azul: solo lleva verde, amarillo y negro.",
+   "Haití tiene unos 11,9 millones de habitantes: más que los otros 13 estados del juego juntos, que suman unos 7,4 millones.",
+   "No todos son islas: Belice está en Centroamérica, y Guyana y Surinam en Sudamérica. En Surinam el idioma oficial es el neerlandés."
+  ],
+  "it": [
+   "L'8 dicembre 1972 Barbados, Guyana, Giamaica e Trinidad e Tobago stabilirono insieme relazioni diplomatiche con Cuba. Ogni 8 dicembre si celebra la Giornata CARICOM-Cuba.",
+   "La bandiera della Giamaica è l'unica di uno stato sovrano senza rosso, bianco né blu: ha solo verde, giallo e nero.",
+   "Haiti ha circa 11,9 milioni di abitanti: più degli altri 13 stati del gioco messi insieme, che arrivano a circa 7,4 milioni.",
+   "Non sono tutte isole: il Belize è in America Centrale, Guyana e Suriname in Sudamerica. In Suriname la lingua ufficiale è l'olandese."
+  ],
+  "en": [
+   "On 8 December 1972 Barbados, Guyana, Jamaica and Trinidad and Tobago established diplomatic relations with Cuba together. Every 8 December is CARICOM-Cuba Day.",
+   "Jamaica's flag is the only one of a sovereign state without red, white or blue: it has only green, yellow and black.",
+   "Haiti has about 11.9 million inhabitants: more than the other 13 states in the game combined, which total about 7.4 million.",
+   "They are not all islands: Belize is in Central America, Guyana and Suriname in South America. Suriname's official language is Dutch."
+  ],
+  "fr": [
+   "Le 8 décembre 1972, la Barbade, le Guyana, la Jamaïque et Trinité-et-Tobago établirent ensemble des relations diplomatiques avec Cuba. Chaque 8 décembre, c'est la Journée CARICOM-Cuba.",
+   "Le drapeau de la Jamaïque est le seul d'un État souverain sans rouge, ni blanc, ni bleu : il n'a que du vert, du jaune et du noir.",
+   "Haïti compte environ 11,9 millions d'habitants : plus que les 13 autres États du jeu réunis, qui en totalisent environ 7,4 millions.",
+   "Ce ne sont pas tous des îles : le Belize est en Amérique centrale, le Guyana et le Suriname en Amérique du Sud. Au Suriname, la langue officielle est le néerlandais."
+  ],
+  "pt": [
+   "Em 8 de dezembro de 1972, Barbados, Guiana, Jamaica e Trinidad e Tobago estabeleceram juntos relações diplomáticas com Cuba. Todo 8 de dezembro é o Dia CARICOM-Cuba.",
+   "A bandeira da Jamaica é a única de um Estado soberano sem vermelho, branco nem azul: tem só verde, amarelo e preto.",
+   "O Haiti tem cerca de 11,9 milhões de habitantes: mais que os outros 13 Estados do jogo juntos, que somam cerca de 7,4 milhões.",
+   "Nem todos são ilhas: Belize fica na América Central, e Guiana e Suriname na América do Sul. No Suriname, a língua oficial é o holandês."
+  ],
+  "de": [
+   "Am 8. Dezember 1972 nahmen Barbados, Guyana, Jamaika sowie Trinidad und Tobago gemeinsam diplomatische Beziehungen zu Kuba auf. Jeder 8. Dezember ist CARICOM-Kuba-Tag.",
+   "Jamaikas Flagge ist die einzige eines souveränen Staates ohne Rot, Weiß und Blau: Sie zeigt nur Grün, Gelb und Schwarz.",
+   "Haiti hat rund 11,9 Millionen Einwohner: mehr als die anderen 13 Staaten des Spiels zusammen, die auf etwa 7,4 Millionen kommen.",
+   "Nicht alle sind Inseln: Belize liegt in Mittelamerika, Guyana und Suriname in Südamerika. In Suriname ist Niederländisch Amtssprache."
+  ]
+ },
+ "motivo": "Notizia: crisi USA-Cuba, ancora la principale del 29-30/12 (attacco all'Avana del 28/12, riunione d'emergenza del Consiglio di Sicurezza del 29/12, Cuba annuncia la rottura delle relazioni diplomatiche, Trump parla di colloqui in corso). Per non ripetere l'elenco storico del 30/12, il tema guarda alla reazione dei vicini: la dichiarazione della CARICOM del 28/12. CRITERIO: i membri a pieno titolo della CARICOM che sono stati indipendenti, 14. ESCLUSI: Montserrat (15º membro, territorio britannico, non è nel gioco) e i membri associati (Bermuda, Isole Cayman ecc.); Cuba non è membro. POSIZIONI: Trinidad e Tobago si è dissociata dalla dichiarazione, la Guyana si è riservata la posizione (nell'info senza nomi, per non svelare risposte). Consiglio di Sicurezza non proposto perché sostituito dalla redazione il 29/12. Scartati: scambio di prigionieri e pausa di 48 ore Russia-Ucraina (tregue già il 15 e il 25/12), raid sauditi in Yemen. Formato g=3: ieri g=4, poi daab, ordina e g=2; ultimo g=3 il 26/12; bandiere varie e poco conosciute, elenco chiuso e non discutibile. Paesi in comune con il 30/12: solo Haiti e Grenada. Fonti: Al Jazeera, CBS e Korea Times/AFP 29-30/12 (attacco e reazioni); Guyana Chronicle, Trinidad Guardian e CaribPulse 28-29/12 (dichiarazione CARICOM); Jamaica Information Service e Wikipedia 'Member states of the Caribbean Community' (membri, 1/8/1973); caricom.org, dichiarazione per i 53 anni delle relazioni CARICOM-Cuba (8/12/1972); Wikipedia 'Flag of Jamaica' e colori in datos.js (unica senza rosso, bianco, blu); popolazioni e lingue da datos.js."
+}
