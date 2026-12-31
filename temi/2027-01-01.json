@@ -1,0 +1,84 @@
+{
+  "fmt": "indizi",
+  "g": 2,
+  "ids": [
+    "USA",
+    "CHE",
+    "KEN",
+    "AUT",
+    "NLD"
+  ],
+  "t": {
+    "es": "Las casas de la ONU",
+    "it": "Le case dell'ONU",
+    "en": "The homes of the UN",
+    "fr": "Les maisons de l'ONU",
+    "pt": "As casas da ONU",
+    "de": "Die Häuser der UNO"
+  },
+  "d": {
+    "es": "Adivina con las pistas los 5 países que acogen las cuatro sedes principales de la ONU y su Corte",
+    "it": "Indovina dagli indizi i 5 paesi che ospitano le quattro sedi principali dell'ONU e la sua Corte",
+    "en": "Use the clues to guess the 5 countries hosting the UN's four headquarters and its Court",
+    "fr": "Devine grâce aux indices les 5 pays qui accueillent les quatre sièges de l'ONU et sa Cour",
+    "pt": "Adivinhe pelas pistas os 5 países que abrigam as quatro sedes principais da ONU e sua Corte",
+    "de": "Errate anhand der Hinweise die 5 Länder mit den vier UNO-Hauptsitzen und dem UNO-Gerichtshof"
+  },
+  "fonte": {
+    "es": "El 1 de enero de 2027 Catherine Pollard, de Guyana, asume como secretaria general interina de la ONU, tras el mandato de António Guterres.",
+    "it": "Il 1º gennaio 2027 Catherine Pollard, della Guyana, diventa segretaria generale ad interim dell'ONU, dopo il mandato di António Guterres.",
+    "en": "On 1 January 2027 Catherine Pollard of Guyana becomes caretaker Secretary-General of the UN, after António Guterres's term.",
+    "fr": "Le 1er janvier 2027, Catherine Pollard, du Guyana, devient secrétaire générale par intérim de l'ONU, après le mandat d'António Guterres.",
+    "pt": "Em 1º de janeiro de 2027, Catherine Pollard, da Guiana, assume como secretária-geral interina da ONU, após o mandato de António Guterres.",
+    "de": "Am 1. Januar 2027 wird Catherine Pollard aus Guyana geschäftsführende UNO-Generalsekretärin, nach der Amtszeit von António Guterres."
+  },
+  "info": {
+    "es": "Desde el 1 de enero de 2027 dirige la ONU una secretaria general interina, Catherine Pollard, hasta el 28 de febrero: el Consejo de Seguridad aún no se ha puesto de acuerdo sobre el sucesor de António Guterres. La ONU trabaja en todo el mundo, pero tiene cuatro sedes principales en cuatro países, y su Corte Internacional de Justicia está en un quinto. Descúbrelos con las pistas: cuantas menos uses, mejor.",
+    "it": "Dal 1º gennaio 2027 l'ONU è guidata da una segretaria generale ad interim, Catherine Pollard, fino al 28 febbraio: il Consiglio di Sicurezza non ha ancora trovato un accordo sul successore di António Guterres. L'ONU lavora in tutto il mondo, ma ha quattro sedi principali in quattro paesi, e la sua Corte internazionale di giustizia si trova in un quinto. Scoprili con gli indizi: meno ne usi, meglio è.",
+    "en": "From 1 January 2027 the UN is led by a caretaker Secretary-General, Catherine Pollard, until 28 February: the Security Council has not yet agreed on a successor to António Guterres. The UN works all over the world, but it has four headquarters in four countries, and its International Court of Justice sits in a fifth. Work them out from the clues: the fewer you use, the better.",
+    "fr": "Depuis le 1er janvier 2027, l'ONU est dirigée par une secrétaire générale par intérim, Catherine Pollard, jusqu'au 28 février : le Conseil de sécurité ne s'est pas encore accordé sur le successeur d'António Guterres. L'ONU agit partout dans le monde, mais elle a quatre sièges dans quatre pays, et sa Cour internationale de Justice se trouve dans un cinquième. Trouve-les avec le moins d'indices possible.",
+    "pt": "Desde 1º de janeiro de 2027, a ONU é dirigida por uma secretária-geral interina, Catherine Pollard, até 28 de fevereiro: o Conselho de Segurança ainda não chegou a um acordo sobre o sucessor de António Guterres. A ONU atua no mundo todo, mas tem quatro sedes principais em quatro países, e sua Corte Internacional de Justiça fica em um quinto. Descubra quais são com o mínimo de pistas.",
+    "de": "Seit dem 1. Januar 2027 leitet Catherine Pollard die UNO geschäftsführend, bis zum 28. Februar: Der Sicherheitsrat hat sich noch nicht auf die Nachfolge von António Guterres geeinigt. Die UNO arbeitet weltweit, hat aber vier Hauptsitze in vier Ländern; ihr Internationaler Gerichtshof sitzt in einem fünften. Finde sie mit möglichst wenigen Hinweisen."
+  },
+  "chicche": {
+    "es": [
+      "Suiza acogía a la ONU en Ginebra desde 1946, pero no se hizo miembro hasta el 10 de septiembre de 2002, tras un referéndum: fue el Estado número 190.",
+      "La sede de Nairobi, en Kenia, nació el 1 de enero de 1996: hoy cumple 31 años. Es la única sede principal de la ONU en África.",
+      "En Viena, la ONU paga un alquiler simbólico: un chelín austriaco al año, unos 7 céntimos de euro, con un contrato de 99 años.",
+      "La sede de Nueva York se levanta donde antes había mataderos y pequeñas industrias. John D. Rockefeller Jr. ofreció 8,5 millones de dólares para comprar el terreno."
+    ],
+    "it": [
+      "La Svizzera ospitava l'ONU a Ginevra dal 1946, ma ne è diventata membro solo il 10 settembre 2002, dopo un referendum: è stata il 190º stato.",
+      "La sede di Nairobi, in Kenya, è nata il 1º gennaio 1996: oggi compie 31 anni. È l'unica sede principale dell'ONU in Africa.",
+      "A Vienna l'ONU paga un affitto simbolico: uno scellino austriaco all'anno, circa 7 centesimi di euro, con un contratto di 99 anni.",
+      "La sede di New York sorge dove prima c'erano mattatoi e piccole industrie. John D. Rockefeller Jr. offrì 8,5 milioni di dollari per comprare il terreno."
+    ],
+    "en": [
+      "Switzerland had hosted the UN in Geneva since 1946, but only became a member on 10 September 2002, after a referendum: it was the 190th state to join.",
+      "The Nairobi headquarters in Kenya was established on 1 January 1996: it turns 31 today. It is the only UN headquarters in Africa.",
+      "In Vienna the UN pays a symbolic rent: one Austrian schilling a year, about 7 euro cents, on a 99-year lease.",
+      "The New York headquarters stands where there used to be slaughterhouses and light industry. John D. Rockefeller Jr. offered $8.5 million to buy the site."
+    ],
+    "fr": [
+      "La Suisse accueillait l'ONU à Genève depuis 1946, mais n'en est devenue membre que le 10 septembre 2002, après un référendum : c'était le 190e État.",
+      "Le siège de Nairobi, au Kenya, est né le 1er janvier 1996 : il a 31 ans aujourd'hui. C'est le seul siège principal de l'ONU en Afrique.",
+      "À Vienne, l'ONU paie un loyer symbolique : un schilling autrichien par an, environ 7 centimes d'euro, avec un bail de 99 ans.",
+      "Le siège de New York se dresse là où il y avait des abattoirs et de petites industries. John D. Rockefeller Jr. offrit 8,5 millions de dollars pour acheter le terrain."
+    ],
+    "pt": [
+      "A Suíça abrigava a ONU em Genebra desde 1946, mas só se tornou membro em 10 de setembro de 2002, após um referendo: foi o 190º Estado.",
+      "A sede de Nairóbi, no Quênia, nasceu em 1º de janeiro de 1996: hoje completa 31 anos. É a única sede principal da ONU na África.",
+      "Em Viena, a ONU paga um aluguel simbólico: um xelim austríaco por ano, cerca de 7 centavos de euro, com um contrato de 99 anos.",
+      "A sede de Nova York fica onde antes havia matadouros e pequenas indústrias. John D. Rockefeller Jr. ofereceu 8,5 milhões de dólares para comprar o terreno."
+    ],
+    "de": [
+      "Die Schweiz beherbergte die UNO in Genf seit 1946, wurde aber erst am 10. September 2002 nach einer Volksabstimmung Mitglied: als 190. Staat.",
+      "Der Sitz in Nairobi, Kenia, entstand am 1. Januar 1996 und wird heute 31 Jahre alt. Er ist der einzige UNO-Hauptsitz in Afrika.",
+      "In Wien zahlt die UNO eine symbolische Miete: einen österreichischen Schilling pro Jahr, etwa 7 Eurocent, bei einem Vertrag über 99 Jahre.",
+      "Der Sitz in New York steht dort, wo es früher Schlachthöfe und Kleinindustrie gab. John D. Rockefeller Jr. bot 8,5 Millionen Dollar für den Kauf des Geländes."
+    ]
+  },
+  "quien": "claude",
+  "hecho": 1798699948657,
+  "motivo": "Notizia: il 1/1/2027, giorno della sfida, Catherine Pollard (Guyana) assume la guida ad interim dell'ONU (nomina dell'Assemblea generale del 23/12, mandato fino al 28/2/2027); Guterres ha lasciato il Palazzo di Vetro il 30/12 (TASS, Anadolu 31/12). È la notizia che cade esattamente domani. La crisi USA-Cuba resta la prima notizia del 30-31/12, ma è già stata il tema del 30 e del 31/12; la tregua di Capodanno Russia-Ucraina ripeterebbe il tema del 15/12; la dichiarazione dello Scudo delle Americhe su Cuba sarebbe un altro elenco di membri dopo la CARICOM. CRITERIO: i 4 paesi con una sede principale dell'ONU (New York USA, Ginevra CHE, Nairobi KEN, Vienna AUT) più i Paesi Bassi, sede della Corte internazionale di giustizia all'Aia. ESCLUSI: sedi delle singole agenzie (Roma FAO, Parigi UNESCO, Londra IMO ecc.). Diverso dal tema del 19/12 (paesi dei segretari generali); non è il Consiglio di Sicurezza, sostituito dalla redazione il 29/12. L'info non nomina città né paesi ospitanti, per non svelare le risposte. POSIZIONI: i testi dicono solo che manca un accordo, senza attribuire veti. Formato «indizi» (prima volta): sono esattamente 5 paesi, su tre continenti e con dati molto diversi; ieri g=3. Fonti: UN News 23/12/2026 (nomina, date, prima scelta ad interim dal 1961); CFR 22/12; unis.unvienna.org (4 sedi, affitto di uno scellino, 99 anni); unon.org (1/1/1996, unica sede in Africa); ungeneva.org (Svizzera membro dal 10/9/2002, 190º stato, referendum); Wikipedia 'Headquarters of the United Nations' (Ginevra 1946, Corte all'Aia); un.org, scheda sulla sede (mattatoi, Rockefeller)."
+}
