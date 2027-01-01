@@ -1,0 +1,86 @@
+{
+  "fmt": "piumeno",
+  "g": 2,
+  "m": "dens",
+  "ids": [
+    "IRN",
+    "TUR",
+    "PAK",
+    "EGY",
+    "SAU",
+    "QAT"
+  ],
+  "t": {
+    "es": "Seis países en la mesa de Teherán",
+    "it": "Sei paesi al tavolo di Teheran",
+    "en": "Six countries at the Tehran table",
+    "fr": "Six pays à la table de Téhéran",
+    "pt": "Seis países à mesa em Teerã",
+    "de": "Sechs Länder am Tisch in Teheran"
+  },
+  "d": {
+    "es": "Adivina si el siguiente país tiene más o menos habitantes por km² que el anterior",
+    "it": "Indovina se il paese successivo ha più o meno abitanti per km² del precedente",
+    "en": "Guess whether the next country has more or fewer people per km² than the one before",
+    "fr": "Devine si le pays suivant a plus ou moins d'habitants au km² que le précédent",
+    "pt": "Adivinhe se o próximo país tem mais ou menos habitantes por km² que o anterior",
+    "de": "Rate, ob das nächste Land mehr oder weniger Einwohner pro km² hat als das vorherige"
+  },
+  "fonte": {
+    "es": "El 1 de enero de 2027 Irán anunció una reunión en Teherán con los ministros de Exteriores de otros cinco países.",
+    "it": "Il 1º gennaio 2027 l'Iran ha annunciato una riunione a Teheran con i ministri degli Esteri di altri cinque paesi.",
+    "en": "On 1 January 2027 Iran announced a meeting in Tehran with the foreign ministers of five other countries.",
+    "fr": "Le 1er janvier 2027, l'Iran a annoncé une réunion à Téhéran avec les ministres des Affaires étrangères de cinq autres pays.",
+    "pt": "Em 1º de janeiro de 2027, o Irã anunciou uma reunião em Teerã com os ministros das Relações Exteriores de outros cinco países.",
+    "de": "Am 1. Januar 2027 kündigte der Iran ein Treffen in Teheran mit den Außenministern fünf weiterer Länder an."
+  },
+  "info": {
+    "es": "Irán ha anunciado una reunión en Teherán con los ministros de Exteriores de otros cinco países, esperados probablemente el domingo 3 de enero. Tema: la seguridad regional. La guerra iniciada el 28 de febrero de 2026 con los ataques de EE. UU. e Israel a Irán sigue sin acuerdo de paz; Trump dice que no ha decidido si habrá nuevos ataques. ¿Cuál de los seis países está más poblado por km²? Adivina si el siguiente tiene más o menos densidad.",
+    "it": "L'Iran ha annunciato una riunione a Teheran con i ministri degli Esteri di altri cinque paesi, attesi probabilmente domenica 3 gennaio. Tema: la sicurezza regionale. La guerra iniziata il 28 febbraio 2026 con gli attacchi di Stati Uniti e Israele all'Iran è ancora senza un accordo di pace; Trump dice di non aver deciso se ci saranno nuovi attacchi. Quanto sono affollati i sei paesi? Indovina se il prossimo ha più o meno abitanti per km².",
+    "en": "Iran has announced a meeting in Tehran with the foreign ministers of five other countries, probably on Sunday 3 January. The topic: regional security. The war that began on 28 February 2026 with US and Israeli strikes on Iran still has no peace deal; Trump says he has not decided on new strikes. How crowded are the six countries? Guess whether the next one has more or fewer people per km².",
+    "fr": "L'Iran a annoncé une réunion à Téhéran avec les ministres des Affaires étrangères de cinq autres pays, attendus sans doute dimanche 3 janvier. Thème : la sécurité régionale. La guerre commencée le 28 février 2026 par les frappes des États-Unis et d'Israël sur l'Iran reste sans accord de paix ; Trump dit ne pas avoir décidé de nouvelles frappes. Devine si le pays suivant a plus ou moins d'habitants au km².",
+    "pt": "O Irã anunciou uma reunião em Teerã com os ministros das Relações Exteriores de outros cinco países, esperados provavelmente no domingo, 3 de janeiro. Tema: a segurança regional. A guerra iniciada em 28 de fevereiro de 2026 com os ataques dos EUA e de Israel ao Irã segue sem acordo de paz; Trump diz que não decidiu se haverá novos ataques. Adivinhe se o próximo país tem mais ou menos habitantes por km².",
+    "de": "Der Iran hat ein Treffen in Teheran mit den Außenministern fünf weiterer Länder angekündigt, wohl am Sonntag, 3. Januar. Thema: die regionale Sicherheit. Für den Krieg, der am 28. Februar 2026 mit Angriffen der USA und Israels auf den Iran begann, gibt es noch kein Friedensabkommen; Trump sagt, er habe nicht über neue Angriffe entschieden. Rate, ob das nächste Land mehr oder weniger Einwohner pro km² hat."
+  },
+  "chicche": {
+    "es": [
+      "Según la FAO, el 98 % de los egipcios vive en solo el 3 % del territorio, a lo largo del valle y el delta del Nilo. El resto es casi todo desierto.",
+      "Arabia Saudí es unas 185 veces más grande que Catar, pero Catar tiene unas 15 veces más habitantes por km².",
+      "Pakistán tiene unos 255 millones de habitantes: más que Irán, Turquía y Arabia Saudí juntos, que suman unos 215 millones.",
+      "En el desierto de Lut, en Irán, los satélites midieron 80,8 °C en el suelo: el récord de la superficie terrestre, empatado con el desierto de Sonora, en México."
+    ],
+    "it": [
+      "Secondo la FAO, il 98% degli egiziani vive su appena il 3% del territorio, lungo la valle e il delta del Nilo. Il resto è quasi tutto deserto.",
+      "L'Arabia Saudita è circa 185 volte più grande del Qatar, ma il Qatar ha circa 15 volte più abitanti per km².",
+      "Il Pakistan ha circa 255 milioni di abitanti: più di Iran, Turchia e Arabia Saudita messi insieme, che arrivano a circa 215 milioni.",
+      "Nel deserto del Lut, in Iran, i satelliti hanno misurato 80,8 °C al suolo: è il record della superficie terrestre, a pari merito con il deserto di Sonora, in Messico."
+    ],
+    "en": [
+      "According to the FAO, 98% of Egyptians live on just 3% of the land, along the Nile Valley and Delta. Almost all the rest is desert.",
+      "Saudi Arabia is about 185 times larger than Qatar, but Qatar has about 15 times more people per km².",
+      "Pakistan has about 255 million people: more than Iran, Turkey and Saudi Arabia combined, which total about 215 million.",
+      "In Iran's Lut Desert, satellites measured 80.8 °C on the ground: the record for Earth's land surface, tied with the Sonoran Desert in Mexico."
+    ],
+    "fr": [
+      "Selon la FAO, 98 % des Égyptiens vivent sur seulement 3 % du territoire, le long de la vallée et du delta du Nil. Le reste est presque entièrement désertique.",
+      "L'Arabie saoudite est environ 185 fois plus grande que le Qatar, mais le Qatar compte environ 15 fois plus d'habitants au km².",
+      "Le Pakistan compte environ 255 millions d'habitants : plus que l'Iran, la Turquie et l'Arabie saoudite réunis, qui totalisent environ 215 millions.",
+      "Dans le désert de Lut, en Iran, les satellites ont mesuré 80,8 °C au sol : le record de la surface terrestre, à égalité avec le désert de Sonora, au Mexique."
+    ],
+    "pt": [
+      "Segundo a FAO, 98% dos egípcios vivem em apenas 3% do território, ao longo do vale e do delta do Nilo. O resto é quase todo deserto.",
+      "A Arábia Saudita é cerca de 185 vezes maior que o Catar, mas o Catar tem cerca de 15 vezes mais habitantes por km².",
+      "O Paquistão tem cerca de 255 milhões de habitantes: mais que Irã, Turquia e Arábia Saudita juntos, que somam cerca de 215 milhões.",
+      "No deserto de Lut, no Irã, satélites mediram 80,8 °C no solo: o recorde da superfície terrestre, empatado com o deserto de Sonora, no México."
+    ],
+    "de": [
+      "Laut FAO leben 98 % der Ägypter auf nur 3 % der Landesfläche, im Niltal und im Nildelta. Der Rest ist fast nur Wüste.",
+      "Saudi-Arabien ist rund 185-mal so groß wie Katar, aber Katar hat rund 15-mal so viele Einwohner pro km².",
+      "Pakistan hat rund 255 Millionen Einwohner: mehr als der Iran, die Türkei und Saudi-Arabien zusammen, die auf rund 215 Millionen kommen.",
+      "In der Wüste Lut im Iran maßen Satelliten 80,8 °C am Boden: Rekord für die Landoberfläche der Erde, gleichauf mit der Sonora-Wüste in Mexiko."
+    ]
+  },
+  "quien": "claude",
+  "hecho": 1798786395306,
+  "motivo": "Notizia: l'Iran annuncia (1/1/2027, portavoce Baghaei) una riunione a Teheran con i ministri degli Esteri di Pakistan, Qatar, Turchia, Arabia Saudita ed Egitto, mentre Trump dice di non aver deciso su nuovi attacchi. ATTENZIONE: la data di domenica 3/1 viene da fonti di stampa (Geo/The News, Axios), Baghaei non l'ha indicata e nessuno dei cinque governi risulta citato per confermare; per questo i testi dicono 'attesi probabilmente'. CRITERIO: i sei paesi della riunione, Iran compreso. L'info nomina solo l'Iran, e Stati Uniti e Israele per il contesto. POSIZIONI: Iran: meccanismo di sicurezza regionale senza interferenze esterne, risposta a ogni attacco; USA: nessuna decisione su nuovi attacchi. Scartati: crisi USA-Cuba (già 30 e 31/12), tregua di Capodanno Russia-Ucraina (tregue già il 15/12), dazi USA al 35% sulle auto canadesi (solo due paesi), presidenza lituana dell'UE (altra organizzazione dopo l'ONU di ieri), petroliera colpita a Hormuz (vittime e dispersi). Formato «piumeno» (prima volta): i paesi sono già dati, quindi nessuna vita persa su una lista ancora non confermata; ieri «indizi». Misura dens: diversa dalla popolazione del 28/12. Il punto più alto sarebbe stato adatto, ma i suoi valori non sono in datos.js e non si potevano controllare. Densità calcolate da popolazione e superficie di datos.js (ab./km²): IRN 56, TUR 110, PAK 289, EGY 118, SAU 17, QAT 256; tra vicini nella catena il rapporto è sempre almeno 1,9 (Turchia ed Egitto, quasi uguali, non sono vicini). Fonti info: The News (Pakistan), Aaj English, Kiprinform, Newscord e Daily Prabhat 1/1/2027. Fonti chicche: FAO 'Egypt at a glance' (98% su 3%); NASA Earth Observatory 'Iran's Lut Desert' 29/11/2024 (80,8 °C, dati 2002-2019, pari con Sonora; Zhao et al., BAMS 2021); popolazioni e superfici di datos.js (SAU/QAT 185 volte; densità 15 volte; IRN+TUR+SAU 215,3 milioni)."
+}
