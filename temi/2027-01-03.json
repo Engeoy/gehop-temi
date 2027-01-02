@@ -1,0 +1,90 @@
+{
+  "g": 4,
+  "ids": [
+    "IRN",
+    "ISR",
+    "LBN",
+    "SYR",
+    "IRQ",
+    "JOR",
+    "KWT",
+    "SAU",
+    "BHR",
+    "QAT",
+    "ARE",
+    "OMN"
+  ],
+  "t": {
+    "es": "Países alcanzados por la guerra de Irán",
+    "it": "Paesi colpiti nella guerra in Iran",
+    "en": "Countries hit in the Iran war",
+    "fr": "Pays touchés par la guerre en Iran",
+    "pt": "Países atingidos na guerra do Irã",
+    "de": "Vom Iran-Krieg getroffene Länder"
+  },
+  "d": {
+    "es": "Pon en el mapa las banderas de 12 países alcanzados por ataques desde el 28 de febrero de 2026",
+    "it": "Metti sulla mappa le bandiere di 12 paesi colpiti da attacchi dal 28 febbraio 2026",
+    "en": "Place on the map the flags of 12 countries hit by attacks since 28 February 2026",
+    "fr": "Place sur la carte les drapeaux de 12 pays touchés par des attaques depuis le 28 février 2026",
+    "pt": "Coloque no mapa as bandeiras de 12 países atingidos por ataques desde 28 de fevereiro de 2026",
+    "de": "Setze die Flaggen von 12 Ländern auf die Karte, die seit dem 28. Februar 2026 getroffen wurden"
+  },
+  "fonte": {
+    "es": "En la noche del 1 al 2 de enero de 2027 Estados Unidos e Israel lanzaron nuevos ataques conjuntos contra Irán, que respondió con misiles.",
+    "it": "Nella notte tra il 1º e il 2 gennaio 2027 Stati Uniti e Israele hanno lanciato nuovi attacchi congiunti contro l'Iran, che ha risposto con missili.",
+    "en": "On the night of 1–2 January 2027 the United States and Israel launched new joint attacks on Iran, which responded with missiles.",
+    "fr": "Dans la nuit du 1er au 2 janvier 2027, les États-Unis et Israël ont lancé de nouvelles attaques conjointes contre l'Iran, qui a riposté par des missiles.",
+    "pt": "Na noite de 1º para 2 de janeiro de 2027, Estados Unidos e Israel lançaram novos ataques conjuntos contra o Irã, que respondeu com mísseis.",
+    "de": "In der Nacht vom 1. auf den 2. Januar 2027 starteten die USA und Israel neue gemeinsame Angriffe auf den Iran, der mit Raketen antwortete."
+  },
+  "info": {
+    "es": "En la noche del 1 al 2 de enero de 2027 Estados Unidos e Israel reanudaron sus ataques conjuntos contra Irán, que respondió con misiles y drones. Washington e Israel dicen que quieren frenar los programas militares y nuclear iraníes; para Teherán es una agresión que viola la Carta de la ONU. La guerra, iniciada el 28 de febrero de 2026, ha alcanzado a muchos otros países de la región. Pon 12 banderas en su país.",
+    "it": "Nella notte tra il 1º e il 2 gennaio 2027 Stati Uniti e Israele hanno ripreso gli attacchi congiunti contro l'Iran, che ha risposto con missili e droni. Washington e Israele dicono di voler fermare i programmi militari e nucleare iraniani; per Teheran è un'aggressione che viola la Carta dell'ONU. La guerra, iniziata il 28 febbraio 2026, ha raggiunto molti altri paesi della regione. Metti 12 bandiere sul loro paese.",
+    "en": "On the night of 1–2 January 2027 the United States and Israel resumed joint attacks on Iran, which responded with missiles and drones. Washington and Israel say they want to stop Iran's military and nuclear programmes; Tehran calls it an aggression that violates the UN Charter. The war, which began on 28 February 2026, has reached many other countries in the region. Place 12 flags on their countries.",
+    "fr": "Dans la nuit du 1er au 2 janvier 2027, les États-Unis et Israël ont repris leurs attaques conjointes contre l'Iran, qui a riposté par des missiles et des drones. Washington et Israël disent vouloir stopper les programmes militaires et nucléaire iraniens ; pour Téhéran, c'est une agression contraire à la Charte de l'ONU. La guerre, commencée le 28 février 2026, a touché bien d'autres pays de la région. Place 12 drapeaux sur leur pays.",
+    "pt": "Na noite de 1º para 2 de janeiro de 2027, Estados Unidos e Israel retomaram os ataques conjuntos contra o Irã, que respondeu com mísseis e drones. Washington e Israel dizem querer frear os programas militares e nuclear iranianos; para Teerã, é uma agressão que viola a Carta da ONU. A guerra, iniciada em 28 de fevereiro de 2026, atingiu muitos outros países da região. Coloque 12 bandeiras em seus países.",
+    "de": "In der Nacht vom 1. auf den 2. Januar 2027 nahmen die USA und Israel ihre gemeinsamen Angriffe auf den Iran wieder auf; dieser antwortete mit Raketen und Drohnen. Washington und Israel wollen nach eigenen Angaben Irans Militär- und Atomprogramme stoppen; Teheran spricht von einer Aggression gegen die UN-Charta. Der Krieg begann am 28. Februar 2026 und erreichte viele weitere Länder der Region. Setze 12 Flaggen auf ihr Land."
+  },
+  "chicche": {
+    "es": [
+      "La bandera de Catar es la más alargada del mundo: 11:28. Según el Guinness, es la única bandera nacional cuyo ancho supera el doble de su altura.",
+      "En la bandera de Irán la frase «Dios es grande» aparece escrita 22 veces en los bordes de las franjas: recuerda el 22 de bahman, día de la revolución de 1979 en el calendario iraní.",
+      "Jordania, Kuwait y Emiratos Árabes Unidos comparten negro, blanco, verde y rojo: son los colores de la bandera de la Revuelta Árabe de 1916 contra el Imperio otomano.",
+      "Baréin significa «dos mares» en árabe. Una explicación es que allí se encuentran dos aguas: la dulce de los manantiales y la salada del golfo."
+    ],
+    "it": [
+      "La bandiera del Qatar è la più allungata del mondo: 11:28. Secondo il Guinness è l'unica bandiera nazionale larga più del doppio della sua altezza.",
+      "Sulla bandiera dell'Iran la frase «Dio è grande» è scritta 22 volte lungo i bordi delle strisce: ricorda il 22 di bahman, giorno della rivoluzione del 1979 nel calendario iraniano.",
+      "Giordania, Kuwait ed Emirati Arabi Uniti condividono nero, bianco, verde e rosso: sono i colori della bandiera della Rivolta araba del 1916 contro l'Impero ottomano.",
+      "Bahrein significa «due mari» in arabo. Una spiegazione è che lì si incontrano due acque: quella dolce delle sorgenti e quella salata del golfo."
+    ],
+    "en": [
+      "Qatar's flag is the most elongated in the world: 11:28. According to Guinness, it is the only national flag more than twice as wide as it is high.",
+      "On Iran's flag the phrase “God is great” is written 22 times along the edges of the stripes: it recalls 22 Bahman, the day of the 1979 revolution in the Iranian calendar.",
+      "Jordan, Kuwait and the United Arab Emirates share black, white, green and red: the colours of the flag of the 1916 Arab Revolt against the Ottoman Empire.",
+      "Bahrain means “two seas” in Arabic. One explanation is that two waters meet there: fresh water from springs and the salt water of the gulf."
+    ],
+    "fr": [
+      "Le drapeau du Qatar est le plus allongé du monde : 11:28. Selon le Guinness, c'est le seul drapeau national dont la largeur dépasse le double de la hauteur.",
+      "Sur le drapeau de l'Iran, la phrase « Dieu est grand » est écrite 22 fois au bord des bandes : elle rappelle le 22 bahman, jour de la révolution de 1979 dans le calendrier iranien.",
+      "La Jordanie, le Koweït et les Émirats arabes unis partagent le noir, le blanc, le vert et le rouge : les couleurs du drapeau de la Révolte arabe de 1916 contre l'Empire ottoman.",
+      "Bahreïn signifie « deux mers » en arabe. Une explication : deux eaux s'y rencontrent, l'eau douce des sources et l'eau salée du golfe."
+    ],
+    "pt": [
+      "A bandeira do Catar é a mais alongada do mundo: 11:28. Segundo o Guinness, é a única bandeira nacional com largura maior que o dobro da altura.",
+      "Na bandeira do Irã, a frase “Deus é grande” aparece escrita 22 vezes nas bordas das faixas: lembra o 22 de bahman, dia da revolução de 1979 no calendário iraniano.",
+      "Jordânia, Kuwait e Emirados Árabes Unidos compartilham preto, branco, verde e vermelho: são as cores da bandeira da Revolta Árabe de 1916 contra o Império Otomano.",
+      "Bahrein significa “dois mares” em árabe. Uma explicação é que ali se encontram duas águas: a doce das nascentes e a salgada do golfo."
+    ],
+    "de": [
+      "Die Flagge Katars ist die längste der Welt: 11:28. Laut Guinness ist sie die einzige Nationalflagge, die mehr als doppelt so breit wie hoch ist.",
+      "Auf der Flagge des Iran steht der Satz „Gott ist groß“ 22-mal an den Rändern der Streifen: Er erinnert an den 22. Bahman, den Tag der Revolution von 1979 im iranischen Kalender.",
+      "Jordanien, Kuwait und die Vereinigten Arabischen Emirate teilen Schwarz, Weiß, Grün und Rot: die Farben der Flagge des Arabischen Aufstands von 1916 gegen das Osmanische Reich.",
+      "Bahrain bedeutet auf Arabisch „zwei Meere“. Eine Erklärung: Dort treffen zwei Wasser aufeinander, das Süßwasser der Quellen und das Salzwasser des Golfs."
+    ]
+  },
+  "quien": "claude",
+  "hecho": 1798872532540,
+  "motivo": "Notizia: nella notte tra il 1º e il 2/1/2027 Stati Uniti e Israele riprendono gli attacchi congiunti all'Iran (operazione «True Alliance»); l'Iran risponde con missili e droni verso Israele e altri paesi della regione. È nettamente la prima notizia del giorno. ATTENZIONE: situazione in evoluzione, testi aggiornati alle 7-8 del 2/1. CRITERIO: stati sul cui territorio, dal 28/2/2026, missili, droni o raid aerei legati a questa guerra (di USA, Israele, Iran o gruppi alleati dell'Iran) sono arrivati a terra, secondo autorità o stampa. Fatti di riferimento: IRN raid USA-Israele dal 28/2; ISR missili iraniani dal 28/2; LBN raid israeliani dal 2/3, dopo i razzi di Hezbollah; SYR attacco iraniano vicino ad al-Tanf 17/7 (il caso più debole: rivendicato dall'Iran e riferito a Reuters da una fonte militare siriana, senza danni); IRQ attacchi iraniani e raid USA da marzo; JOR base di Muwaffaq Salti a luglio, due missili a terra l'8-9/9 secondo l'esercito giordano; KWT Camp Arifjan e aeroporto, marzo; SAU Riad e Prince Sultan, marzo; BHR Sitra, marzo; QAT Ras Laffan e Al Udeid, marzo; ARE Dubai e Abu Dhabi, marzo; OMN porti di Duqm e Salalah, marzo (droni: l'attribuzione all'Iran è delle fonti). ESCLUSI: Turchia (missili intercettati dalla NATO); Azerbaigian (attacco a Nakhchivan del 5/3 negato dall'Iran); Cipro (colpita la base britannica di Akrotiri; per Londra il drone non partì dall'Iran); Yemen (raid del 2026 attribuiti ad Arabia Saudita e governo yemenita, conflitto distinto). Per questo i testi dicono «12 paesi» e non «tutti». Nessun riferimento a vittime. POSIZIONI: USA e Israele: fermare programmi militari e nucleare; Iran: aggressione contraria alla Carta dell'ONU, chiesta riunione d'urgenza del Consiglio di Sicurezza. Formato g=4: bandiere già date, adatto a un elenco discutibile; ieri «piumeno», ultimo g=4 il 30/12; «daab» (da Israele all'Iran) scartato perché già usato questa settimana. Secondo tema di fila sull'Iran perché la guerra è ripresa, ma il tipo è diverso (ieri i sei paesi di una riunione). Gli 8 paesi del Golfo erano anche nel tema del 12/12, fuori dai 14 giorni. Fonti info: Al Jazeera, CBS, The National, AP/CP24, ABC Australia, Infobae/EFE, TASS 2/1/2027. Fonti criterio: Wikipedia '2026 Iran war' e '2026 Iranian strikes on Arab countries', Al-Monitor/Reuters 17/7, Al Jazeera 9/9, Argus (porti dell'Oman), Yahoo/Al Jazeera e Dawn 3/2026. Fonti chicche: Guinness World Records 'Longest national flag'; University of Illinois CSAMES 'Flag of Iran'; Wikipedia 'Flag of Jordan' e 'Pan-Arab colors', colori in datos.js; EBSCO e New World Encyclopedia 'Bahrain'."
+}
