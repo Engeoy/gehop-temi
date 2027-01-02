@@ -1,0 +1,13 @@
+{
+  "data": "2027-01-01",
+  "totali": {
+    "da_diretto": 3,
+    "da_ig": 1,
+    "giocatori": 1,
+    "pas_fin": 4,
+    "pas_ini": 5,
+    "visitatori": 4
+  },
+  "fonte": "Firebase, nodo statistiche/2027-01-01",
+  "salvato": "2027-01-02T02:01:36Z"
+}
